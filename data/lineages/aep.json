@@ -1,0 +1,49 @@
+{
+  "affiliate_id": "aep",
+  "canonical_name": "Association of Educational Psychologists",
+  "short_name": "AEP",
+  "nodes": [
+    {
+      "id": "aep",
+      "canonical_name": "Association of Educational Psychologists",
+      "short_name": "AEP",
+      "other_names": [],
+      "founded_year": 1962,
+      "founded_date": "1962-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "526T",
+      "mrc_warwick_ref": "MSS.524",
+      "sector": ["Educational Psychologists", "Child Psychology Services", "Local Education Authorities"],
+      "headquarters_historical": "22 The Avenue, Eastbourne, East Sussex / 4 The Riverside Centre, Frankland Lane, Durham DH1 5TA",
+      "summary": "Founded in 1962 as the specialist independent professional trade union for qualified educational psychologists employed across local education authorities and health services in England, Wales, and Northern Ireland. Affiliated to the TUC in 2004.",
+      "source_ids": ["marsh_vol5", "mrc_aep", "co_annual_report_2004"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Including Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "mrc_aep",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Association of Educational Psychologists Archive (MSS.524)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_2004",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2004",
+      "year": 2005,
+      "publisher": "HMSO"
+    }
+  ]
+}

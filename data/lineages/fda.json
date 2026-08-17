@@ -1,0 +1,82 @@
+{
+  "affiliate_id": "fda",
+  "canonical_name": "FDA",
+  "short_name": "FDA",
+  "nodes": [
+    {
+      "id": "fda",
+      "canonical_name": "FDA",
+      "short_name": "FDA",
+      "other_names": [
+        "Association of First Division Civil Servants (1919-2000)",
+        "FDA - The Union for Senior Managers and Professionals in Public Service"
+      ],
+      "founded_year": 1919,
+      "founded_date": "1919-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "074T",
+      "mrc_warwick_ref": "MSS.473",
+      "sector": ["Senior Civil Servants (SCS)", "Fast Stream Graduates", "Government Lawyers (GLD)", "Crown Prosecutors (CPS)", "HM Inspectors of Taxes (ARC)"],
+      "headquarters_historical": "8 Leake Street, London SE1 7NN",
+      "summary": "Founded in 1919 as the Association of First Division Civil Servants to represent the top policy-making Administrative Class of Whitehall. Affiliated to the TUC in 1977 and absorbed the Association of HM Inspectors of Taxes (AIT) in 1999.",
+      "source_ids": ["marsh_vol5", "mrc_fda", "co_annual_report_1999"]
+    },
+    {
+      "id": "ait_1901",
+      "canonical_name": "Association of HM Inspectors of Taxes",
+      "short_name": "AIT",
+      "other_names": [],
+      "founded_year": 1901,
+      "founded_date": "1901-01-01",
+      "dissolved_year": 1999,
+      "dissolved_date": "1999-01-01",
+      "fate": "Amalgamated into the FDA, forming the ARC (Association of Revenue and Customs) Section",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "051T",
+      "mrc_warwick_ref": "MSS.473/AIT",
+      "sector": ["HM Inspectors of Taxes", "Senior Revenue Policy Officials"],
+      "headquarters_historical": "London",
+      "summary": "Founded in 1901 to represent fully qualified Inspectors of Taxes in the Board of Inland Revenue, merging into FDA in 1999 as its ARC section.",
+      "source_ids": ["marsh_vol5", "mrc_fda"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-ait-fda-merger-1999",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 1999,
+      "exact_date": "1999-01-01",
+      "source_union_ids": ["ait_1901"],
+      "target_union_id": "fda",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "The Association of HM Inspectors of Taxes transferred engagements to the FDA, forming the Association of Revenue and Customs (ARC) section of the FDA.",
+      "source_ids": ["marsh_vol5", "mrc_fda", "co_annual_report_1999"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "mrc_fda",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "FDA Archive Collection (MSS.473)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1999",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1999",
+      "year": 2000,
+      "publisher": "HMSO"
+    }
+  ]
+}

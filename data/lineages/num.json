@@ -1,0 +1,205 @@
+{
+  "affiliate_id": "num",
+  "canonical_name": "National Union of Mineworkers",
+  "short_name": "NUM",
+  "nodes": [
+    {
+      "id": "num",
+      "canonical_name": "National Union of Mineworkers",
+      "short_name": "NUM",
+      "other_names": [],
+      "founded_year": 1945,
+      "founded_date": "1945-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "084T",
+      "mrc_warwick_ref": "MSS.292 / NUM Area Records (Barnsley, Cardiff, Durham)",
+      "sector": ["Coal Miners", "Colliery Surface Workers", "Opencast Extraction", "Coke & By-Product Plants"],
+      "headquarters_historical": "Miners' Offices, 2 Huddersfield Road, Barnsley, South Yorkshire S70 2LS / 222 Euston Road, London NW1",
+      "summary": "Formed on 1 January 1945 through the structural transformation of the Mineworkers' Federation of Great Britain (MFGB) into a unified national industrial union. Represented over 700,000 miners upon coal nationalisation in 1947, playing a historic role in British industrial and political history through the strikes of 1972, 1974, and the 1984-1985 miners' strike.",
+      "source_ids": ["marsh_vol2", "arnot_miners_history", "mrc_num", "co_annual_report_1945"]
+    },
+    {
+      "id": "mfgb_1889",
+      "canonical_name": "Mineworkers' Federation of Great Britain",
+      "short_name": "MFGB",
+      "other_names": ["Miners' Federation of Great Britain"],
+      "founded_year": 1889,
+      "founded_date": "1889-11-26",
+      "dissolved_year": 1945,
+      "dissolved_date": "1945-01-01",
+      "fate": "Reconstituted as the National Union of Mineworkers (NUM)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "084T",
+      "mrc_warwick_ref": "MSS.292/MF",
+      "sector": ["Coalfield Federation", "County Miners' Unions"],
+      "headquarters_historical": "50 Russell Square, London WC1",
+      "summary": "Founded in Newport, Monmouthshire, in November 1889 by Ben Pickard and Keir Hardie to federate autonomous county mining unions, campaigning for the 8-hour day and national minimum wage legislation (Coal Mines Act 1912).",
+      "source_ids": ["marsh_vol2", "arnot_miners_history"]
+    },
+    {
+      "id": "yorkshire_miners_1858",
+      "canonical_name": "Yorkshire Miners' Association",
+      "short_name": "YMA",
+      "other_names": ["South Yorkshire Miners' Association (1858-1881)", "West Yorkshire Miners' Association (1863-1881)"],
+      "founded_year": 1858,
+      "founded_date": "1858-01-01",
+      "dissolved_year": 1945,
+      "dissolved_date": "1945-01-01",
+      "fate": "Reconstituted as NUM Yorkshire Area",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "013T",
+      "mrc_warwick_ref": "NUM Barnsley Archive",
+      "sector": ["Yorkshire Coalfield Miners"],
+      "headquarters_historical": "Miners' Offices, Victoria Road, Barnsley",
+      "summary": "Formed in 1858 in Barnsley; became the largest and most influential constituent area in the MFGB and NUM under Herbert Smith, Arthur Horner, and Arthur Scargill.",
+      "source_ids": ["marsh_vol2", "machin_yorkshire_miners"]
+    },
+    {
+      "id": "south_wales_miners_1898",
+      "canonical_name": "South Wales Miners' Federation",
+      "short_name": "SWMF",
+      "other_names": ["The Fed"],
+      "founded_year": 1898,
+      "founded_date": "1898-10-01",
+      "dissolved_year": 1945,
+      "dissolved_date": "1945-01-01",
+      "fate": "Reconstituted as NUM South Wales Area",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "1180T",
+      "mrc_warwick_ref": "South Wales Coalfield Collection, Swansea University",
+      "sector": ["South Wales Valleys Coal Miners", "Anthracite & Steam Coal Miners"],
+      "headquarters_historical": "2 St Andrew's Crescent, Cardiff",
+      "summary": "Founded in 1898 following the six-month South Wales coal dispute to abolish the sliding scale. Renowned for community solidarity, lodge institutes, and radical industrial syndicalism (*The Miners' Next Step*, 1912).",
+      "source_ids": ["marsh_vol2", "francis_smith_the_fed"]
+    },
+    {
+      "id": "durham_miners_1869",
+      "canonical_name": "Durham Miners' Association",
+      "short_name": "DMA",
+      "other_names": [],
+      "founded_year": 1869,
+      "founded_date": "1869-11-20",
+      "dissolved_year": 1945,
+      "dissolved_date": "1945-01-01",
+      "fate": "Reconstituted as NUM Durham Area",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "043T",
+      "mrc_warwick_ref": "Durham County Record Office / Redhills Durham",
+      "sector": ["Durham Coalfield Miners", "Colliery Mechanics"],
+      "headquarters_historical": "Redhills, Durham DH1 4BD",
+      "summary": "Founded in 1869 at the Market Hotel, Durham, led by William Crawford, John Wilson, and Peter Lee. Organizers of the historic annual Durham Miners' Gala (The Big Meeting) since 1871.",
+      "source_ids": ["marsh_vol2", "garside_durham_miners"]
+    },
+    {
+      "id": "scottish_miners_1894",
+      "canonical_name": "National Union of Scottish Mineworkers",
+      "short_name": "NUSM",
+      "other_names": ["Scottish Miners' Federation (1894-1914)"],
+      "founded_year": 1894,
+      "founded_date": "1894-01-01",
+      "dissolved_year": 1945,
+      "dissolved_date": "1945-01-01",
+      "fate": "Reconstituted as NUM Scottish Area",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "72T(S)",
+      "mrc_warwick_ref": "National Library of Scotland / Scottish Mining Museum",
+      "sector": ["Lanarkshire, Fife, Ayrshire & Lothians Coal Miners"],
+      "headquarters_historical": "5 Hillside Crescent, Edinburgh",
+      "summary": "Founded in 1894 by Keir Hardie and Robert Smillie to unite Scottish county colliery unions, playing a militant vanguard role under Abe Moffat and Mick McGahey.",
+      "source_ids": ["marsh_vol2", "arnot_miners_history"]
+    },
+    {
+      "id": "notts_miners_1880",
+      "canonical_name": "Nottinghamshire Miners' Association",
+      "short_name": "NMA",
+      "other_names": [],
+      "founded_year": 1880,
+      "founded_date": "1880-01-01",
+      "dissolved_year": 1945,
+      "dissolved_date": "1945-01-01",
+      "fate": "Reconstituted as NUM Nottinghamshire Area",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "038T",
+      "mrc_warwick_ref": "Nottinghamshire Archives",
+      "sector": ["Nottinghamshire Coalfield Miners"],
+      "headquarters_historical": "Miners' Offices, Nottingham Road, Mansfield",
+      "summary": "Founded in 1880 to represent colliers across the East Midlands coalfield, reconstructing into the NUM Nottinghamshire Area in 1945.",
+      "source_ids": ["marsh_vol2", "arnot_miners_history"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-num-1945-reconstitution",
+      "event_type": "AMALGAMATION",
+      "year": 1945,
+      "exact_date": "1945-01-01",
+      "source_union_ids": [
+        "mfgb_1889",
+        "yorkshire_miners_1858",
+        "south_wales_miners_1898",
+        "durham_miners_1869",
+        "scottish_miners_1894",
+        "notts_miners_1880"
+      ],
+      "target_union_id": "num",
+      "statutory_basis": "Societies (Miscellaneous Provisions) Act 1940",
+      "description": "The Mineworkers' Federation of Great Britain (MFGB) and its constituent county associations (Yorkshire, South Wales, Durham, Scotland, Lancashire, Nottinghamshire, etc.) restructured into a single national industrial union: the National Union of Mineworkers (NUM).",
+      "source_ids": ["marsh_vol2", "arnot_miners_history", "co_annual_report_1945"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol2",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 2 (Engineering, Mining, Metals)",
+      "volume": 2,
+      "year": 1984,
+      "publisher": "Gower Press"
+    },
+    {
+      "source_id": "arnot_miners_history",
+      "author": "Page Arnot, R.",
+      "title": "The Miners: A History of the Miners' Federation of Great Britain (4 Volumes)",
+      "volume": "1-4",
+      "year": 1949,
+      "publisher": "George Allen & Unwin"
+    },
+    {
+      "source_id": "francis_smith_the_fed",
+      "author": "Francis, Hywel and Smith, David",
+      "title": "The Fed: A History of the South Wales Miners in the Twentieth Century",
+      "year": 1980,
+      "publisher": "Lawrence & Wishart"
+    },
+    {
+      "source_id": "machin_yorkshire_miners",
+      "author": "Machin, Frank",
+      "title": "The Yorkshire Miners: A History",
+      "year": 1958,
+      "publisher": "NUM Yorkshire Area"
+    },
+    {
+      "source_id": "garside_durham_miners",
+      "author": "Garside, W.R.",
+      "title": "The Durham Miners 1919-1960",
+      "year": 1971,
+      "publisher": "Allen & Unwin"
+    },
+    {
+      "source_id": "mrc_num",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "National Union of Mineworkers Archive Collection (MSS.292)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1945",
+      "author": "Chief Registrar of Friendly Societies",
+      "title": "Report of the Chief Registrar of Friendly Societies: Trade Unions 1945",
+      "year": 1946,
+      "publisher": "HMSO"
+    }
+  ]
+}

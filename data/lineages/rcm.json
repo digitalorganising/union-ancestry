@@ -1,0 +1,61 @@
+{
+  "affiliate_id": "rcm",
+  "canonical_name": "Royal College of Midwives",
+  "short_name": "RCM",
+  "nodes": [
+    {
+      "id": "rcm",
+      "canonical_name": "Royal College of Midwives",
+      "short_name": "RCM",
+      "other_names": [
+        "Matron's Aid or Trained Midwives Registration Society (1881-1886)",
+        "Midwives' Institute (1886-1941)",
+        "College of Midwives (1941-1947)"
+      ],
+      "founded_year": 1881,
+      "founded_date": "1881-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "515T",
+      "mrc_warwick_ref": "RCM Archives / Royal College of Obstetricians and Gynaecologists",
+      "sector": ["Midwives", "Maternity Support Workers", "Student Midwives", "Community & Hospital Maternity Units"],
+      "headquarters_historical": "10-18 Union Street, London SE1 1SZ / 15 Mansfield Street, London W1M 0BE",
+      "summary": "Founded in 1881 by Zepherina Smith and Louisa Hubbard as the Matron's Aid Society to professionalize midwifery. Successfully campaigned for the landmark Midwives Act 1902, granted Royal Patronage in 1947, registered as an independent trade union, and affiliated to the TUC in 2015, representing over 90% of UK practicing midwives.",
+      "source_ids": ["marsh_vol5", "cowell_wainwright_history_of_rcm", "rivers_midwives_act", "co_annual_report_2015"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Health, Nursing, Midwifery)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "cowell_wainwright_history_of_rcm",
+      "author": "Cowell, B. and Wainwright, D.",
+      "title": "Behind the Blue Door: The History of the Royal College of Midwives 1881-1981",
+      "year": 1981,
+      "publisher": "Baillière Tindall"
+    },
+    {
+      "source_id": "rivers_midwives_act",
+      "author": "Rivers, John",
+      "title": "The Story of the Midwives Act 1902",
+      "year": 1952,
+      "publisher": "RCM"
+    },
+    {
+      "source_id": "co_annual_report_2015",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2015",
+      "year": 2016,
+      "publisher": "HMSO"
+    }
+  ]
+}

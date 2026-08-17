@@ -1,0 +1,94 @@
+{
+  "affiliate_id": "tssa",
+  "canonical_name": "Transport Salaried Staffs' Association",
+  "short_name": "TSSA",
+  "nodes": [
+    {
+      "id": "tssa",
+      "canonical_name": "Transport Salaried Staffs' Association",
+      "short_name": "TSSA",
+      "other_names": [
+        "National Association of General Railway Clerks (1897-1899)",
+        "Railway Clerks' Association (RCA, 1899-1951)"
+      ],
+      "founded_year": 1897,
+      "founded_date": "1897-05-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "376T",
+      "mrc_warwick_ref": "MSS.55",
+      "sector": ["Railway Clerical & Management", "Travel Agencies", "Ferry & Shipping Administrative", "Transport Logistics"],
+      "headquarters_historical": "Walkden House, 10 Melton Street, London NW1 2EJ / 17 Devonshire Square, London EC2M 4SQ",
+      "summary": "Founded in Sheffield in May 1897 as the National Association of General Railway Clerks, renaming to the Railway Clerks' Association (RCA) in 1899 under A.G. Walkden. Adopted TSSA in 1951 to organize salaried clerical, supervisory, and managerial staff across rail, travel trade, and transport.",
+      "source_ids": ["marsh_vol4", "bagwell_railway_clerks", "mrc_tssa"]
+    },
+    {
+      "id": "nagrc_1897",
+      "canonical_name": "National Association of General Railway Clerks",
+      "short_name": "NAGRC",
+      "other_names": [],
+      "founded_year": 1897,
+      "founded_date": "1897-05-01",
+      "dissolved_year": 1899,
+      "dissolved_date": "1899-01-01",
+      "fate": "Renamed Railway Clerks' Association (RCA)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "376T",
+      "mrc_warwick_ref": "MSS.55",
+      "sector": ["Railway Clerks", "Booking Clerks", "Goods Office Clerks"],
+      "headquarters_historical": "Sheffield, Yorkshire",
+      "summary": "Formed at a conference of railway clerks in Sheffield to address low salaries, uncompensated overtime, and Victorian company bans on trade unionism among salaried rail staff.",
+      "source_ids": ["marsh_vol4", "bagwell_railway_clerks"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-rename-rca-1899",
+      "event_type": "NAME_CHANGE",
+      "year": 1899,
+      "exact_date": "1899-01-01",
+      "source_union_ids": ["nagrc_1897"],
+      "target_union_id": "tssa",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The National Association of General Railway Clerks formally adopted the name Railway Clerks' Association (RCA), registered with the Chief Registrar on 30 January 1900.",
+      "source_ids": ["marsh_vol4", "bagwell_railway_clerks"]
+    },
+    {
+      "event_id": "ev-rename-tssa-1951",
+      "event_type": "NAME_CHANGE",
+      "year": 1951,
+      "exact_date": "1951-01-01",
+      "source_union_ids": ["tssa"],
+      "target_union_id": "tssa",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The Railway Clerks' Association changed its name to the Transport Salaried Staffs' Association (TSSA) following transport nationalisation under the Transport Act 1947.",
+      "source_ids": ["marsh_vol4", "bagwell_railway_clerks"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Transport, Distribution, Media, Entertainment)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "bagwell_railway_clerks",
+      "author": "Bagwell, Philip S.",
+      "title": "Out of the Rut: A History of the Transport Salaried Staffs' Association 1897-1977",
+      "year": 1978,
+      "publisher": "TSSA",
+      "notes": "Comprehensive 80th-anniversary history of the RCA and TSSA."
+    },
+    {
+      "source_id": "mrc_tssa",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Transport Salaried Staffs' Association Archive Collection (MSS.55)",
+      "year": 2024
+    }
+  ]
+}

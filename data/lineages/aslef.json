@@ -1,0 +1,88 @@
+{
+  "affiliate_id": "aslef",
+  "canonical_name": "Associated Society of Locomotive Engineers and Firemen",
+  "short_name": "ASLEF",
+  "nodes": [
+    {
+      "id": "aslef",
+      "canonical_name": "Associated Society of Locomotive Engineers and Firemen",
+      "short_name": "ASLEF",
+      "other_names": [],
+      "founded_year": 1880,
+      "founded_date": "1880-01-29",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "006T",
+      "mrc_warwick_ref": "MSS.143",
+      "sector": ["Train Drivers", "Locomotive Operators", "Rail Transport"],
+      "headquarters_historical": "77 St John Street, London EC1M 4NN (formerly 9 Arkwright Road, Hampstead)",
+      "summary": "Founded in 1880 in Leeds by locomotive enginemen and firemen seeking a specialist craft union distinct from all-grade railway bodies. Preserved its independence by declining the 1913 NUR merger, organizing the vast majority of mainline and London Underground train drivers.",
+      "source_ids": ["marsh_vol4", "raynes_engines", "mrc_aslef", "mckillop_aslef"]
+    },
+    {
+      "id": "leeds_eng_1880",
+      "canonical_name": "Leeds Locomotive Enginemen and Firemen's Society",
+      "short_name": "LLEFS",
+      "other_names": [],
+      "founded_year": 1879,
+      "founded_date": "1879-12-01",
+      "dissolved_year": 1880,
+      "dissolved_date": "1880-01-29",
+      "fate": "Reconstituted on a national scale as ASLEF",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "MSS.143",
+      "sector": ["Locomotive Drivers", "Engine Cleaners"],
+      "headquarters_historical": "Leeds, Yorkshire",
+      "summary": "Local association formed at the Commercial Inn, Sweet Street, Holbeck, Leeds, following wage reductions by railway companies, initiating the national convention that founded ASLEF in January 1880.",
+      "source_ids": ["marsh_vol4", "raynes_engines"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-aslef-foundation-1880",
+      "event_type": "AMALGAMATION",
+      "year": 1880,
+      "exact_date": "1880-01-29",
+      "source_union_ids": ["leeds_eng_1880"],
+      "target_union_id": "aslef",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The Leeds society formally established the Associated Society of Locomotive Engineers and Firemen (ASLEF) as a nationwide craft trade union, registered under the Trade Union Act 1871 on 14 February 1881.",
+      "source_ids": ["marsh_vol4", "raynes_engines", "mrc_aslef"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Transport, Distribution, Media, Entertainment)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "raynes_engines",
+      "author": "Raynes, J.R.",
+      "title": "Engines and Men: The History of the Associated Society of Locomotive Engineers and Firemen",
+      "year": 1921,
+      "publisher": "Goodall & Suddick",
+      "notes": "Foundational early history of ASLEF's origins in Leeds and industrial disputes of the late 19th century."
+    },
+    {
+      "source_id": "mckillop_aslef",
+      "author": "McKillop, Norman",
+      "title": "The Lighted Flame: A History of the Associated Society of Locomotive Engineers and Firemen",
+      "year": 1950,
+      "publisher": "Nelson",
+      "notes": "Comprehensive 70th-anniversary history of ASLEF through the 1924 and 1955 railway strikes."
+    },
+    {
+      "source_id": "mrc_aslef",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Associated Society of Locomotive Engineers and Firemen Archive (MSS.143)",
+      "year": 2024
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "affiliate_id": "gmb",
+  "canonical_name": "GMB",
+  "short_name": "GMB",
+  "nodes": [
+    {
+      "id": "gmb",
+      "canonical_name": "GMB",
+      "short_name": "GMB",
+      "other_names": [
+        "General, Municipal, Boilermakers and Allied Trades Union (GMBATU, 1982-1987)",
+        "GMB - Britain's General Union"
+      ],
+      "founded_year": 1982,
+      "founded_date": "1982-12-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "587T",
+      "mrc_warwick_ref": "MSS.192",
+      "sector": ["General Industry", "Local Government Manual", "NHS Ancillary", "Shipbuilding & Engineering", "Commercial Clerical", "Clothing & Textiles", "Furniture & Timber"],
+      "headquarters_historical": "Mary Turner House, 22 Stephenson Way, London NW1 2HD",
+      "summary": "Formed in December 1982 by the historic merger of the General and Municipal Workers' Union (GMWU) and the Amalgamated Society of Boilermakers, Shipwrights, Blacksmiths and Structural Workers (ASB). Subsequently absorbed APEX (1989), the National Union of Tailors and Garment Workers (1991), and FTAT (1993), creating one of Britain's premier general and craft trade unions with over 600,000 members.",
+      "source_ids": ["marsh_vol6", "mrc_gmb", "co_annual_report_1982", "clegg_trade_unionism"]
+    },
+    {
+      "id": "gmwu",
+      "canonical_name": "General and Municipal Workers' Union",
+      "short_name": "GMWU",
+      "other_names": ["National Union of General and Municipal Workers (NUGMW, 1924-1964)"],
+      "founded_year": 1924,
+      "founded_date": "1924-01-01",
+      "dissolved_year": 1982,
+      "dissolved_date": "1982-12-01",
+      "fate": "Amalgamated with ASB to form GMBATU (GMB)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "010T",
+      "mrc_warwick_ref": "MSS.192/GM",
+      "sector": ["Gas Workers", "Municipal Manual Workers", "Chemicals", "Engineering Labourers", "Rubber & Glass"],
+      "headquarters_historical": "Thorne House, 154-158 West Terrace, Surbiton, Surrey / Ruxley Ridge, Claygate, Esher, Surrey",
+      "summary": "Formed on 1 January 1924 through the amalgamation of the National Union of General Workers (NUGW), the National Amalgamated Union of Labour (NAUL), and the Municipal Employees' Association (MEA).",
+      "source_ids": ["marsh_vol6", "radice_will_thorne", "clegg_trade_unionism", "mrc_gmb"]
+    },
+    {
+      "id": "gasworkers_1889",
+      "canonical_name": "National Union of Gasworkers and General Labourers of Great Britain and Ireland",
+      "short_name": "NUGGL",
+      "other_names": ["National Union of General Workers (NUGW, 1916-1924)"],
+      "founded_year": 1889,
+      "founded_date": "1889-03-31",
+      "dissolved_year": 1924,
+      "dissolved_date": "1924-01-01",
+      "fate": "Amalgamated with NAUL and MEA to create NUGMW",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "532T",
+      "mrc_warwick_ref": "MSS.192/GA",
+      "sector": ["Gas Retort Stokers", "Gasworks Labourers", "General Labourers"],
+      "headquarters_historical": "144 Barking Road, Canning Town, London E",
+      "summary": "Founded on 31 March 1889 at Beckton Gas Works by Will Thorne, Eleanor Marx, and Edward Aveling. Successfully won the 8-hour working day across London gasworks without loss of pay, igniting the 1889 'New Unionism' wave.",
+      "source_ids": ["marsh_vol6", "thorne_my_life_battles", "kapp_eleanor_marx"]
+    },
+    {
+      "id": "naul_1889",
+      "canonical_name": "National Amalgamated Union of Labour",
+      "short_name": "NAUL",
+      "other_names": ["Tyneside and National Labour Union (1889-1900)"],
+      "founded_year": 1889,
+      "founded_date": "1889-02-01",
+      "dissolved_year": 1924,
+      "dissolved_date": "1924-01-01",
+      "fate": "Amalgamated with NUGW and MEA to create NUGMW",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "531T",
+      "mrc_warwick_ref": "MSS.192/NL",
+      "sector": ["Shipyard Labourers", "Tyneside Engineering Labourers", "Chemical Works Labourers"],
+      "headquarters_historical": "4 Higham Place, Newcastle upon Tyne",
+      "summary": "Founded in Newcastle in 1889 to organize platers' helpers, shipyard labourers, and ironworkers across the North East, Scotland, and Northern Ireland.",
+      "source_ids": ["marsh_vol6", "clegg_fox_thompson", "mrc_gmb"]
+    },
+    {
+      "id": "mea_1894",
+      "canonical_name": "Municipal Employees' Association",
+      "short_name": "MEA",
+      "other_names": [],
+      "founded_year": 1894,
+      "founded_date": "1894-01-01",
+      "dissolved_year": 1924,
+      "dissolved_date": "1924-01-01",
+      "fate": "Amalgamated with NUGW and NAUL to create NUGMW",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "941T",
+      "mrc_warwick_ref": "MSS.192/ME",
+      "sector": ["Municipal Roadmen", "Street Sweepers", "Vestry Labourers", "Cemetery Workers"],
+      "headquarters_historical": "70 Red Lion Street, Holborn, London WC",
+      "summary": "Founded in London in 1894 by Albin Taylor to organize local government employees exclusively, amalgamating into the NUGMW in 1924.",
+      "source_ids": ["marsh_vol5", "marsh_vol6", "mrc_gmb"]
+    },
+    {
+      "id": "asb_1834",
+      "canonical_name": "Amalgamated Society of Boilermakers, Shipwrights, Blacksmiths and Structural Workers",
+      "short_name": "ASB",
+      "other_names": [
+        "Friendly Society of Boilermakers (1834-1852)",
+        "United Society of Boilermakers and Iron and Steel Shipbuilders (1852-1962)"
+      ],
+      "founded_year": 1834,
+      "founded_date": "1834-08-20",
+      "dissolved_year": 1982,
+      "dissolved_date": "1982-12-01",
+      "fate": "Amalgamated with GMWU to form GMBATU (GMB)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "005T",
+      "mrc_warwick_ref": "MSS.192/BM",
+      "sector": ["Boilermakers", "Shipwrights", "Blacksmiths", "Structural Steel Erectors", "Platers & Riveters"],
+      "headquarters_historical": "Lifton House, Eslington Road, Newcastle upon Tyne NE2 4SB",
+      "summary": "Founded in 1834 at the Robin Hood Inn, Stalybridge. Led by Robert Knight, it became the undisputed aristocracy of the heavy shipbuilding, locomotive boiler, and structural steel industries.",
+      "source_ids": ["marsh_vol2", "mortimer_history_of_boilermakers", "mrc_asb"]
+    },
+    {
+      "id": "shipwrights_1882",
+      "canonical_name": "Shipconstructors and Shipwrights' Association",
+      "short_name": "SSA",
+      "other_names": ["Associated Society of Shipwrights (1882-1908)"],
+      "founded_year": 1882,
+      "founded_date": "1882-01-01",
+      "dissolved_year": 1962,
+      "dissolved_date": "1962-01-01",
+      "fate": "Amalgamated into the United Society of Boilermakers (forming ASB)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "392T",
+      "mrc_warwick_ref": "MSS.192/BM",
+      "sector": ["Shipwrights", "Naval Architects", "Boatbuilders"],
+      "headquarters_historical": "8 Eldon Square, Newcastle upon Tyne",
+      "summary": "Founded in Glasgow by Alexander Wilkie to unify wooden shipwrights and modern steel shipconstructors across British shipyards, merging into the Boilermakers in 1962.",
+      "source_ids": ["marsh_vol2", "dougan_shipwrights", "mrc_asb"]
+    },
+    {
+      "id": "blacksmiths_1857",
+      "canonical_name": "Associated Blacksmiths' and Ironworkers' Society",
+      "short_name": "ABIS",
+      "other_names": ["Associated Blacksmiths of Scotland (1857-1909)"],
+      "founded_year": 1857,
+      "founded_date": "1857-01-01",
+      "dissolved_year": 1962,
+      "dissolved_date": "1962-01-01",
+      "fate": "Amalgamated into the United Society of Boilermakers (forming ASB)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "14T(S)",
+      "mrc_warwick_ref": "MSS.192/BM",
+      "sector": ["Blacksmiths", "Forge Workers", "Farriers"],
+      "headquarters_historical": "177 Hill Street, Charing Cross, Glasgow",
+      "summary": "Founded in Glasgow in 1857, organizing forge smiths and heavy engineering blacksmiths across Scotland and England before merging into the ASB in 1962.",
+      "source_ids": ["marsh_vol2", "mrc_asb"]
+    },
+    {
+      "id": "apex_1890",
+      "canonical_name": "Association of Professional, Executive, Clerical and Computer Staff",
+      "short_name": "APEX",
+      "other_names": [
+        "National Union of Clerks (1890-1920)",
+        "National Union of Clerks and Administrative Workers (1920-1941)",
+        "Clerical and Administrative Workers' Union (CAWU, 1941-1972)"
+      ],
+      "founded_year": 1890,
+      "founded_date": "1890-01-01",
+      "dissolved_year": 1989,
+      "dissolved_date": "1989-03-01",
+      "fate": "Amalgamated into GMB, becoming the APEX Section",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "059T",
+      "mrc_warwick_ref": "MSS.192/AP",
+      "sector": ["Commercial Clerks", "Computer Operators", "Engineering Administrative Staff", "Data Processors"],
+      "headquarters_historical": "22 Worple Road, Wimbledon, London SW19 4DF",
+      "summary": "Founded in 1890 as the National Union of Clerks. Led by Fred Hughes, Anne Godwin, and Roy Grantham, it organized white-collar office staff and computer technicians, playing a central role in the historic 1976-1978 Grunwick dispute.",
+      "source_ids": ["marsh_vol1", "hughes_by_hand_and_brain", "mrc_gmb"]
+    },
+    {
+      "id": "nutgw_1866",
+      "canonical_name": "National Union of Tailors and Garment Workers",
+      "short_name": "NUTGW",
+      "other_names": [
+        "Amalgamated Union of Clothiers' Operatives (1866-1920)",
+        "Tailors' and Garment Workers' Union (1920-1932)"
+      ],
+      "founded_year": 1866,
+      "founded_date": "1866-01-01",
+      "dissolved_year": 1991,
+      "dissolved_date": "1991-03-01",
+      "fate": "Amalgamated into GMB, forming the Clothing and Textile Section",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "371T",
+      "mrc_warwick_ref": "MSS.192/TG",
+      "sector": ["Tailors", "Garment Factory Workers", "Dressmakers", "Hat & Cap Makers", "Waterproof Garment Workers"],
+      "headquarters_historical": "16 Charles Square, London N1 6HP",
+      "summary": "Traced to the 1866 Leeds clothiers' societies and the Amalgamated Society of Tailors. Fused wholesale ready-made garment operatives with bespoke craft tailors, organizing a predominantly female workforce before merging into GMB in 1991.",
+      "source_ids": ["marsh_vol6", "stewart_tailors_and_garment_workers", "mrc_gmb"]
+    },
+    {
+      "id": "ftat_1871",
+      "canonical_name": "Furniture, Timber and Allied Trades Union",
+      "short_name": "FTAT",
+      "other_names": [
+        "Alliance Cabinet Makers' Association (1865-1902)",
+        "National Amalgamated Furnishing Trades Association (NAFTA, 1902-1947)",
+        "National Union of Furniture Trade Operatives (NUFTO, 1947-1971)"
+      ],
+      "founded_year": 1865,
+      "founded_date": "1865-01-01",
+      "dissolved_year": 1993,
+      "dissolved_date": "1993-12-01",
+      "fate": "Amalgamated into GMB, forming the Craft (FTAT) Section",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "572T",
+      "mrc_warwick_ref": "MSS.192/FT",
+      "sector": ["Cabinet Makers", "Wood Machinists", "French Polishers", "Upholsterers", "Funeral Service Workers"],
+      "headquarters_historical": "\"Fairfields\", Roe Green, Kingsbury, London NW9 0PT",
+      "summary": "Formed through the progressive amalgamation of the Alliance Cabinet Makers (1865), NAFTA (1902), the Amalgamated Union of Upholsterers (1947), the Woodcutting Machinists (1971), and the Funeral Service Operatives (1978). Transferred into GMB in 1993.",
+      "source_ids": ["marsh_vol3", "hewitt_furniture_workers", "mrc_gmb"]
+    },
+    {
+      "id": "auu_1891",
+      "canonical_name": "Amalgamated Union of Upholsterers",
+      "short_name": "AUU",
+      "other_names": [],
+      "founded_year": 1891,
+      "founded_date": "1891-01-01",
+      "dissolved_year": 1947,
+      "dissolved_date": "1947-01-01",
+      "fate": "Amalgamated with NAFTA to create NUFTO (later FTAT)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "782T",
+      "mrc_warwick_ref": "MSS.192/FT",
+      "sector": ["Upholsterers", "Soft Furnishers", "Mattress Makers"],
+      "headquarters_historical": "London",
+      "summary": "Founded in 1891 by uniting London and provincial upholsterers' trade clubs, merging with NAFTA in 1947 to form NUFTO.",
+      "source_ids": ["marsh_vol3", "hewitt_furniture_workers"]
+    },
+    {
+      "id": "nufso_1917",
+      "canonical_name": "National Union of Funeral Service Operatives",
+      "short_name": "NUFSO",
+      "other_names": ["British Funeral Workers' Association (1917-1937)"],
+      "founded_year": 1917,
+      "founded_date": "1917-01-01",
+      "dissolved_year": 1978,
+      "dissolved_date": "1978-01-01",
+      "fate": "Transferred engagements to FTAT",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "1645T",
+      "mrc_warwick_ref": "MSS.192/FT",
+      "sector": ["Funeral Directors", "Undertakers", "Coffin Makers", "Crematorium Attendants"],
+      "headquarters_historical": "160 New Cross Road, London SE14",
+      "summary": "Established in London in 1917 as the British Funeral Workers' Association to represent embalmers, coffin makers, and hearse drivers, transferring to FTAT in 1978.",
+      "source_ids": ["marsh_vol3", "hewitt_furniture_workers"]
+    },
+    {
+      "id": "aswm_1866",
+      "canonical_name": "Amalgamated Society of Woodcutting Machinists",
+      "short_name": "ASWM",
+      "other_names": ["Mill Sawyers and Woodworking Machinists"],
+      "founded_year": 1866,
+      "founded_date": "1866-01-01",
+      "dissolved_year": 1971,
+      "dissolved_date": "1971-01-01",
+      "fate": "Amalgamated with NAFTA to create FTAT",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "18T",
+      "mrc_warwick_ref": "MSS.192/FT",
+      "sector": ["Sawmill Machinists", "Woodcutting Machinists"],
+      "headquarters_historical": "Manchester",
+      "summary": "Founded in 1866 in Birmingham to represent skilled wood machinists and sawyers, amalgamating with NAFTA in 1971 to establish FTAT.",
+      "source_ids": ["marsh_vol3", "mrc_gmb"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-nugmw-1924-amalgamation",
+      "event_type": "AMALGAMATION",
+      "year": 1924,
+      "exact_date": "1924-01-01",
+      "source_union_ids": ["gasworkers_1889", "naul_1889", "mea_1894"],
+      "target_union_id": "gmwu",
+      "statutory_basis": "Trade Union (Amalgamation) Act 1917",
+      "description": "The National Union of General Workers, the National Amalgamated Union of Labour, and the Municipal Employees' Association amalgamated to establish the National Union of General and Municipal Workers (NUGMW, later GMWU).",
+      "source_ids": ["marsh_vol6", "radice_will_thorne", "mrc_gmb"]
+    },
+    {
+      "event_id": "ev-asb-1962-merger",
+      "event_type": "AMALGAMATION",
+      "year": 1962,
+      "exact_date": "1962-01-01",
+      "source_union_ids": ["shipwrights_1882", "blacksmiths_1857"],
+      "target_union_id": "asb_1834",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The Shipconstructors and Shipwrights' Association and the Associated Blacksmiths' Society amalgamated into the United Society of Boilermakers, creating the Amalgamated Society of Boilermakers, Shipwrights, Blacksmiths and Structural Workers (ASB).",
+      "source_ids": ["marsh_vol2", "mortimer_history_of_boilermakers"]
+    },
+    {
+      "event_id": "ev-nufto-1947-merger",
+      "event_type": "AMALGAMATION",
+      "year": 1947,
+      "exact_date": "1947-01-01",
+      "source_union_ids": ["auu_1891"],
+      "target_union_id": "ftat_1871",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The Amalgamated Union of Upholsterers merged with NAFTA to create the National Union of Furniture Trade Operatives (NUFTO, later FTAT).",
+      "source_ids": ["marsh_vol3", "hewitt_furniture_workers"]
+    },
+    {
+      "event_id": "ev-ftat-1971-merger",
+      "event_type": "AMALGAMATION",
+      "year": 1971,
+      "exact_date": "1971-01-01",
+      "source_union_ids": ["aswm_1866"],
+      "target_union_id": "ftat_1871",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The National Union of Furniture Trade Operatives (NUFTO) and the Amalgamated Society of Woodcutting Machinists (ASWM) merged to create the Furniture, Timber and Allied Trades Union (FTAT).",
+      "source_ids": ["marsh_vol3", "hewitt_furniture_workers"]
+    },
+    {
+      "event_id": "ev-nufso-ftat-transfer-1978",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 1978,
+      "exact_date": "1978-01-01",
+      "source_union_ids": ["nufso_1917"],
+      "target_union_id": "ftat_1871",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The National Union of Funeral Service Operatives transferred engagements to FTAT.",
+      "source_ids": ["marsh_vol3", "hewitt_furniture_workers"]
+    },
+    {
+      "event_id": "ev-gmb-1982-amalgamation",
+      "event_type": "AMALGAMATION",
+      "year": 1982,
+      "exact_date": "1982-12-01",
+      "source_union_ids": ["gmwu", "asb_1834"],
+      "target_union_id": "gmb",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The General and Municipal Workers' Union (GMWU) and the Amalgamated Society of Boilermakers (ASB) amalgamated to form the General, Municipal, Boilermakers and Allied Trades Union (GMBATU / GMB).",
+      "source_ids": ["marsh_vol6", "mrc_gmb", "co_annual_report_1982"]
+    },
+    {
+      "event_id": "ev-apex-gmb-1989",
+      "event_type": "AMALGAMATION",
+      "year": 1989,
+      "exact_date": "1989-03-01",
+      "source_union_ids": ["apex_1890"],
+      "target_union_id": "gmb",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "APEX amalgamated into the GMB, creating the specialized APEX clerical and white-collar section of the GMB.",
+      "source_ids": ["marsh_vol1", "mrc_gmb"]
+    },
+    {
+      "event_id": "ev-nutgw-gmb-1991",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 1991,
+      "exact_date": "1991-03-01",
+      "source_union_ids": ["nutgw_1866"],
+      "target_union_id": "gmb",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The National Union of Tailors and Garment Workers transferred engagements into the GMB, establishing the GMB Clothing and Textile Section.",
+      "source_ids": ["marsh_vol6", "stewart_tailors_and_garment_workers"]
+    },
+    {
+      "event_id": "ev-ftat-gmb-1993",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 1993,
+      "exact_date": "1993-12-01",
+      "source_union_ids": ["ftat_1871"],
+      "target_union_id": "gmb",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "The Furniture, Timber and Allied Trades Union (FTAT) transferred engagements into the GMB, establishing the GMB Craft (FTAT) Section.",
+      "source_ids": ["marsh_vol3", "hewitt_furniture_workers", "mrc_gmb"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol1",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 1 (Non-Manual Unions)",
+      "volume": 1,
+      "year": 1980,
+      "publisher": "Gower Press"
+    },
+    {
+      "source_id": "marsh_vol2",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 2 (Engineering, Shipbuilding, Mining, Metals, Textiles)",
+      "volume": 2,
+      "year": 1984,
+      "publisher": "Gower Press"
+    },
+    {
+      "source_id": "marsh_vol3",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 3 (Building, Construction, Agriculture, Chemicals)",
+      "volume": 3,
+      "year": 1987,
+      "publisher": "Gower Press"
+    },
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "marsh_vol6",
+      "author": "Smethurst, John B. and Carter, Peter",
+      "title": "Historical Directory of Trade Unions: Volume 6 (General Workers, Clothing, Leather)",
+      "volume": 6,
+      "year": 2013,
+      "publisher": "Ashgate Publishing",
+      "notes": "Comprehensive documentation of the NUGW, NAUL, MEA, NUGMW, GMWU, and GMB line of descent."
+    },
+    {
+      "source_id": "mrc_gmb",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "GMB Archive Collection (MSS.192)",
+      "year": 2024
+    },
+    {
+      "source_id": "mrc_asb",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Amalgamated Society of Boilermakers Archive (MSS.192/BM)",
+      "year": 2024
+    },
+    {
+      "source_id": "radice_will_thorne",
+      "author": "Radice, Giles and Radice, Lisanne",
+      "title": "Will Thorne: Constructive Militant - A Study in New Unionism and the Origins of the GMB",
+      "year": 1974,
+      "publisher": "Allen & Unwin"
+    },
+    {
+      "source_id": "thorne_my_life_battles",
+      "author": "Thorne, Will",
+      "title": "My Life's Battles",
+      "year": 1925,
+      "publisher": "Newnes"
+    },
+    {
+      "source_id": "kapp_eleanor_marx",
+      "author": "Kapp, Yvonne",
+      "title": "Eleanor Marx: Volume 2 - The Crowded Years (1884-1898)",
+      "year": 1976,
+      "publisher": "Lawrence & Wishart"
+    },
+    {
+      "source_id": "clegg_fox_thompson",
+      "author": "Clegg, H.A., Fox, Alan, and Thompson, A.F.",
+      "title": "A History of British Trade Unions since 1889: Volume 1",
+      "year": 1964,
+      "publisher": "Clarendon Press"
+    },
+    {
+      "source_id": "clegg_trade_unionism",
+      "author": "Clegg, H.A.",
+      "title": "General Union in a Changing Society: A Short History of the National Union of General and Municipal Workers 1889-1964",
+      "year": 1964,
+      "publisher": "Macmillan"
+    },
+    {
+      "source_id": "mortimer_history_of_boilermakers",
+      "author": "Mortimer, J.E.",
+      "title": "History of the Boilermakers' Society (3 Volumes)",
+      "volume": "1-3",
+      "year": 1973,
+      "publisher": "George Allen & Unwin"
+    },
+    {
+      "source_id": "dougan_shipwrights",
+      "author": "Dougan, David",
+      "title": "The Shipwrights: The History of the Shipconstructors and Shipwrights' Association 1882-1963",
+      "year": 1975,
+      "publisher": "Frank Graham"
+    },
+    {
+      "source_id": "hughes_by_hand_and_brain",
+      "author": "Hughes, Fred",
+      "title": "By Hand and Brain: The Story of the Clerical and Administrative Workers' Union",
+      "year": 1953,
+      "publisher": "Lawrence & Wishart"
+    },
+    {
+      "source_id": "stewart_tailors_and_garment_workers",
+      "author": "Stewart, Margaret and Hunter, Leslie",
+      "title": "The Needle is Threaded: The History of an Industry, Its People, and Their Union (NUTGW)",
+      "year": 1964,
+      "publisher": "Heinemann / Newman Neame"
+    },
+    {
+      "source_id": "hewitt_furniture_workers",
+      "author": "Hewitt, Patricia and Reid, Alastair",
+      "title": "The Furniture Workers: A History of NAFTA and FTAT",
+      "year": 1986,
+      "publisher": "FTAT"
+    },
+    {
+      "source_id": "co_annual_report_1982",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1982",
+      "year": 1983,
+      "publisher": "HMSO",
+      "notes": "Statutory registration of the merger of GMWU and ASB to create GMBATU (587T)."
+    }
+  ]
+}

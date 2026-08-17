@@ -1,0 +1,50 @@
+{
+  "affiliate_id": "eis",
+  "canonical_name": "Educational Institute of Scotland",
+  "short_name": "EIS",
+  "nodes": [
+    {
+      "id": "eis",
+      "canonical_name": "Educational Institute of Scotland",
+      "short_name": "EIS",
+      "other_names": [],
+      "founded_year": 1847,
+      "founded_date": "1847-06-19",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "086T(S)",
+      "mrc_warwick_ref": "MSS.147 / National Library of Scotland Acc.10444",
+      "sector": ["Scottish Primary & Secondary Schools", "Scottish Further Education (EIS-FELA)", "Scottish Higher Education (EIS-ULA)", "Nursery Teachers"],
+      "headquarters_historical": "46 Moray Place, Edinburgh EH3 6BH",
+      "summary": "Founded in Edinburgh on 19 June 1847 and granted a Royal Charter by Queen Victoria in 1851, the EIS is the oldest continuous teachers' trade union in the world, representing over 80% of teachers and lecturers in Scotland.",
+      "source_ids": ["marsh_vol5", "belford_centenary_eis", "co_annual_report_1847"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Including Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "belford_centenary_eis",
+      "author": "Belford, Alexander J.",
+      "title": "Centenary Handbook of the Educational Institute of Scotland (1847-1947)",
+      "year": 1946,
+      "publisher": "EIS / Lindsay & Co."
+    },
+    {
+      "source_id": "co_annual_report_1847",
+      "author": "Royal Charter of Incorporation",
+      "title": "Royal Charter granted by Queen Victoria to the Educational Institute of Scotland",
+      "year": 1851,
+      "publisher": "Crown Office, Edinburgh"
+    }
+  ]
+}

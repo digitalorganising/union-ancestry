@@ -1,0 +1,204 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UnionAncestryDataset",
+  "description": "Schema for UK Trade Union Ancestry and Lineage Graph Data",
+  "type": "object",
+  "required": ["affiliate_id", "canonical_name", "nodes", "events", "sources"],
+  "properties": {
+    "affiliate_id": {
+      "type": "string",
+      "description": "Unique slug of the top-level TUC affiliate (e.g., 'unite', 'unison', 'gmb')"
+    },
+    "canonical_name": {
+      "type": "string",
+      "description": "Official current registered name of the trade union"
+    },
+    "short_name": {
+      "type": "string",
+      "description": "Common acronym or abbreviation (e.g., 'UNISON', 'Unite', 'RMT')"
+    },
+    "nodes": {
+      "type": "array",
+      "description": "List of all historical union entities in this lineage tree",
+      "items": {
+        "$ref": "#/definitions/UnionNode"
+      }
+    },
+    "events": {
+      "type": "array",
+      "description": "List of all transition events (amalgamations, transfers of engagements, name changes, breakaways)",
+      "items": {
+        "$ref": "#/definitions/LineageEvent"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "description": "Bibliographic references supporting this dataset",
+      "items": {
+        "$ref": "#/definitions/SourceCitation"
+      }
+    }
+  },
+  "definitions": {
+    "UnionNode": {
+      "type": "object",
+      "required": ["id", "canonical_name", "founded_year"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier slug (e.g., 'tgwu', 'cohse', 'ase-1851')"
+        },
+        "canonical_name": {
+          "type": "string",
+          "description": "Full formal name of the union during its operational period"
+        },
+        "short_name": {
+          "type": ["string", "null"],
+          "description": "Acronym or short name (e.g. 'TGWU', 'NALGO', 'NUPE')"
+        },
+        "other_names": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Alternative, regional, or informal names"
+        },
+        "founded_year": {
+          "type": "integer",
+          "description": "Year the union was established"
+        },
+        "founded_date": {
+          "type": ["string", "null"],
+          "description": "ISO date string (YYYY-MM-DD) if exact date is verified"
+        },
+        "dissolved_year": {
+          "type": ["integer", "null"],
+          "description": "Year of dissolution, merger, or transfer of engagements. Null if currently active."
+        },
+        "dissolved_date": {
+          "type": ["string", "null"],
+          "description": "ISO date string (YYYY-MM-DD) if exact date is verified"
+        },
+        "fate": {
+          "type": ["string", "null"],
+          "description": "Summary of what happened to this union (e.g., 'Amalgamated into UNISON in 1993')"
+        },
+        "is_current_tuc_affiliate": {
+          "type": "boolean",
+          "description": "True if this node is currently an independent TUC affiliate"
+        },
+        "co_registration_number": {
+          "type": ["string", "null"],
+          "description": "Certification Officer / Friendly Societies registration number (e.g., '1802T', '567T')"
+        },
+        "mrc_warwick_ref": {
+          "type": ["string", "null"],
+          "description": "Modern Records Centre (Warwick University) archival collection reference (e.g., 'MSS.126/TG')"
+        },
+        "sector": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Primary industry/sector tags (e.g., ['Health', 'Local Government', 'Docks'])"
+        },
+        "headquarters_historical": {
+          "type": ["string", "null"],
+          "description": "Historical main head office address / town"
+        },
+        "summary": {
+          "type": ["string", "null"],
+          "description": "Academic biographical summary of the union's role, origin, and significance"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "List of source citation IDs from the dataset's sources array"
+        }
+      }
+    },
+    "LineageEvent": {
+      "type": "object",
+      "required": ["event_id", "event_type", "year", "source_union_ids", "target_union_id"],
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "description": "Unique event slug (e.g., 'merger-cohse-nalgo-nupe-1993')"
+        },
+        "event_type": {
+          "type": "string",
+          "enum": [
+            "AMALGAMATION",
+            "TRANSFER_OF_ENGAGEMENTS",
+            "NAME_CHANGE",
+            "FEDERATION_FORMATION",
+            "SECESSION_BREAKAWAY",
+            "DISSOLUTION"
+          ],
+          "description": "Legal/organizational mechanism of transition"
+        },
+        "year": {
+          "type": "integer",
+          "description": "Year event took effect"
+        },
+        "exact_date": {
+          "type": ["string", "null"],
+          "description": "ISO date string (YYYY-MM-DD) if verified"
+        },
+        "source_union_ids": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "IDs of the predecessor unions contributing membership/assets"
+        },
+        "target_union_id": {
+          "type": "string",
+          "description": "ID of the resulting or absorbing union"
+        },
+        "statutory_basis": {
+          "type": ["string", "null"],
+          "description": "Statutory instrument or Trade Union Act reference (e.g., 'Trade Union (Amalgamations, etc.) Act 1964')"
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed historical context and outcome of the transition"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "SourceCitation": {
+      "type": "object",
+      "required": ["source_id", "title", "author"],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "description": "Unique key (e.g., 'marsh_vol1', 'mrc_mss126', 'co_annual_report_1993')"
+        },
+        "author": {
+          "type": "string",
+          "description": "Author, editor, or statutory body"
+        },
+        "title": {
+          "type": "string",
+          "description": "Title of publication, archive catalog, or statutory document"
+        },
+        "volume": {
+          "type": ["string", "integer", "null"]
+        },
+        "year": {
+          "type": ["integer", "string", "null"]
+        },
+        "pages": {
+          "type": ["string", "null"]
+        },
+        "publisher": {
+          "type": ["string", "null"]
+        },
+        "url": {
+          "type": ["string", "null"]
+        },
+        "notes": {
+          "type": ["string", "null"]
+        }
+      }
+    }
+  }
+}

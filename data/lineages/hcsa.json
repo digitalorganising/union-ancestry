@@ -1,0 +1,52 @@
+{
+  "affiliate_id": "hcsa",
+  "canonical_name": "Hospital Consultants and Specialists Association",
+  "short_name": "HCSA",
+  "nodes": [
+    {
+      "id": "hcsa",
+      "canonical_name": "Hospital Consultants and Specialists Association",
+      "short_name": "HCSA",
+      "other_names": [
+        "Regional Hospitals Consultants and Specialists Association (RHCSA, 1948-1974)"
+      ],
+      "founded_year": 1948,
+      "founded_date": "1948-07-05",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "510T",
+      "mrc_warwick_ref": "HCSA Archives, Basingstoke",
+      "sector": ["Hospital Medical Consultants", "Associate Specialists", "Specialty Doctors", "Resident Hospital Doctors"],
+      "headquarters_historical": "Number One, Kingsclere Road, Basingstoke, Hampshire RG21 6UG",
+      "summary": "Founded in 1948 upon the birth of the NHS as the Regional Hospitals Consultants and Specialists Association (RHCSA) to represent hospital consultants outside teaching hospitals. Renamed HCSA in 1974, registered as a trade union in 1979, and affiliated to the TUC in 2016, providing dedicated industrial representation for hospital doctors and surgical specialists.",
+      "source_ids": ["marsh_vol5", "hcsa_golden_jubilee", "co_annual_report_2016"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Health, Medical Practitioners)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "hcsa_golden_jubilee",
+      "author": "Hospital Consultants and Specialists Association",
+      "title": "Fifty Years of Doctor Advocacy: The Story of the HCSA 1948-1998",
+      "year": 1998,
+      "publisher": "HCSA"
+    },
+    {
+      "source_id": "co_annual_report_2016",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2016",
+      "year": 2017,
+      "publisher": "HMSO"
+    }
+  ]
+}

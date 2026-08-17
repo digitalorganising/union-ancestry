@@ -1,0 +1,97 @@
+{
+  "affiliate_id": "nsead",
+  "canonical_name": "National Society for Education in Art and Design",
+  "short_name": "NSEAD",
+  "nodes": [
+    {
+      "id": "nsead",
+      "canonical_name": "National Society for Education in Art and Design",
+      "short_name": "NSEAD",
+      "other_names": [],
+      "founded_year": 1984,
+      "founded_date": "1984-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "539T",
+      "mrc_warwick_ref": "National Art Education Archive, Bretton Hall / Warwick MSS.523",
+      "sector": ["Art Teachers", "Design Educators", "Fine Art Lecturers", "Craft & Media Educators"],
+      "headquarters_historical": "3 Yeomanry Mews, Commercial Road, Bromham, Chippenham, Wilts SN15 2JW",
+      "summary": "Formed in 1984 by the amalgamation of the National Society for Art Education (NSAE, f. 1888 as the Society of Art Masters) and the Society for Education through Art (SEA, f. 1940), serving as the specialist UK trade union and professional body for art, craft, and design educators.",
+      "source_ids": ["marsh_vol5", "mrc_nsead", "co_annual_report_1984"]
+    },
+    {
+      "id": "nsae_1888",
+      "canonical_name": "National Society for Art Education",
+      "short_name": "NSAE",
+      "other_names": ["Society of Art Masters (SAM, 1888-1944)"],
+      "founded_year": 1888,
+      "founded_date": "1888-01-01",
+      "dissolved_year": 1984,
+      "dissolved_date": "1984-01-01",
+      "fate": "Amalgamated with SEA to create NSEAD",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "415T",
+      "mrc_warwick_ref": "MSS.523/NSA",
+      "sector": ["Art Masters", "Schools of Art Principals", "Drawing Teachers"],
+      "headquarters_historical": "London & Corsham, Wiltshire",
+      "summary": "Founded in 1888 in London by masters holding South Kensington Art Certificates to raise the professional status of art instruction in municipal art schools and grammar institutions.",
+      "source_ids": ["marsh_vol5", "mrc_nsead"]
+    },
+    {
+      "id": "sea_1940",
+      "canonical_name": "Society for Education through Art",
+      "short_name": "SEA",
+      "other_names": ["New Society of Art Teachers (1884-1940)", "Art Teachers' Guild (1900-1940)"],
+      "founded_year": 1940,
+      "founded_date": "1940-01-01",
+      "dissolved_year": 1984,
+      "dissolved_date": "1984-01-01",
+      "fate": "Amalgamated with NSAE to create NSEAD",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "MSS.523/SEA",
+      "sector": ["School Art Teachers", "Art Education Theorists"],
+      "headquarters_historical": "London",
+      "summary": "Formed in 1940 under the influence of Herbert Read and Marion Richardson by merging the Art Teachers' Guild (1900) and the New Society of Art Teachers (1884), championing child-centred creative education.",
+      "source_ids": ["marsh_vol5", "mrc_nsead"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-nsead-amalgamation-1984",
+      "event_type": "AMALGAMATION",
+      "year": 1984,
+      "exact_date": "1984-01-01",
+      "source_union_ids": ["nsae_1888", "sea_1940"],
+      "target_union_id": "nsead",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The National Society for Art Education (NSAE) and the Society for Education through Art (SEA) amalgamated to create the National Society for Education in Art and Design (NSEAD).",
+      "source_ids": ["marsh_vol5", "mrc_nsead", "co_annual_report_1984"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Including Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "mrc_nsead",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "National Society for Education in Art and Design Archive (MSS.523)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1984",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1984",
+      "year": 1985,
+      "publisher": "HMSO"
+    }
+  ]
+}

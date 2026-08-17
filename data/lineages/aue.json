@@ -1,0 +1,43 @@
+{
+  "affiliate_id": "aue",
+  "canonical_name": "Artists' Union England",
+  "short_name": "AUE",
+  "nodes": [
+    {
+      "id": "aue",
+      "canonical_name": "Artists' Union England",
+      "short_name": "AUE",
+      "other_names": [],
+      "founded_year": 2014,
+      "founded_date": "2014-05-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "817T",
+      "mrc_warwick_ref": "AUE Archives, London / Newcastle",
+      "sector": ["Visual Artists", "Applied & Contemporary Artists", "Socially Engaged Artists", "Gallery Educators & Curators"],
+      "headquarters_historical": "Kemp House, 152 City Road, London EC1V 2NX",
+      "summary": "Founded in May 2014 by practicing visual and applied artists to establish standard rates of pay for public commissions, exhibitions, and educational workshops. Received statutory trade union certification in 2016 (Registration 817T) and affiliated to the TUC in 2016.",
+      "source_ids": ["aue_constitution", "co_annual_report_2016"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "aue_constitution",
+      "author": "Artists' Union England",
+      "title": "AUE Foundation Rules and Constitution",
+      "year": 2014,
+      "publisher": "AUE"
+    },
+    {
+      "source_id": "co_annual_report_2016",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2016",
+      "year": 2017,
+      "publisher": "HMSO",
+      "notes": "Statutory registration record of Artists' Union England (817T)."
+    }
+  ]
+}

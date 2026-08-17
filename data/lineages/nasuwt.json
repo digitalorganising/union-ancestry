@@ -1,0 +1,104 @@
+{
+  "affiliate_id": "nasuwt",
+  "canonical_name": "NASUWT",
+  "short_name": "NASUWT",
+  "nodes": [
+    {
+      "id": "nasuwt",
+      "canonical_name": "NASUWT",
+      "short_name": "NASUWT",
+      "other_names": ["National Association of Schoolmasters Union of Women Teachers", "The Teachers' Union"],
+      "founded_year": 1976,
+      "founded_date": "1976-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "581T",
+      "mrc_warwick_ref": "MSS.394",
+      "sector": ["Primary & Secondary School Teachers", "Headteachers", "School Leaders", "Sixth Form Colleges"],
+      "headquarters_historical": "Hillscourt Education Centre, Rose Hill, Rednal, Birmingham B45 8RS",
+      "summary": "Formed in 1976 through the amalgamation of the National Association of Schoolmasters (NAS) and the Union of Women Teachers (UWT), creating one of the UK's largest professional trade unions for classroom teachers and school leaders across England, Wales, Scotland, and Northern Ireland.",
+      "source_ids": ["marsh_vol5", "mrc_nasuwt", "co_annual_report_1976", "seifert_teacher_militancy"]
+    },
+    {
+      "id": "nas_1919",
+      "canonical_name": "National Association of Schoolmasters",
+      "short_name": "NAS",
+      "other_names": ["National Association of Men Teachers (1919-1922)"],
+      "founded_year": 1919,
+      "founded_date": "1919-09-01",
+      "dissolved_year": 1976,
+      "dissolved_date": "1976-01-01",
+      "fate": "Amalgamated with UWT to form NASUWT",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "416T",
+      "mrc_warwick_ref": "MSS.394/NAS",
+      "sector": ["Male Schoolteachers", "Grammar & Secondary Schoolmasters"],
+      "headquarters_historical": "Swan Court, Waterhouse Lane, Hemel Hempstead, Herts",
+      "summary": "Founded in 1919 as a breakaway from the NUT following bitter disputes over equal pay referenda, establishing an assertive, militant trade union organization for male teachers in state schools.",
+      "source_ids": ["marsh_vol5", "mrc_nasuwt"]
+    },
+    {
+      "id": "uwt_1965",
+      "canonical_name": "Union of Women Teachers",
+      "short_name": "UWT",
+      "other_names": [],
+      "founded_year": 1965,
+      "founded_date": "1965-01-01",
+      "dissolved_year": 1976,
+      "dissolved_date": "1976-01-01",
+      "fate": "Amalgamated with NAS to form NASUWT",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "512T",
+      "mrc_warwick_ref": "MSS.394/UWT",
+      "sector": ["Female Schoolteachers"],
+      "headquarters_historical": "Swan Court, Waterhouse Lane, Hemel Hempstead, Herts",
+      "summary": "Formed in 1965 by women teachers seeking joint collective bargaining and professional cooperation alongside the NAS, culminating in the 1976 merger to establish NASUWT.",
+      "source_ids": ["marsh_vol5", "mrc_nasuwt"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-nasuwt-amalgamation-1976",
+      "event_type": "AMALGAMATION",
+      "year": 1976,
+      "exact_date": "1976-01-01",
+      "source_union_ids": ["nas_1919", "uwt_1965"],
+      "target_union_id": "nasuwt",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The National Association of Schoolmasters (NAS) and the Union of Women Teachers (UWT) amalgamated to establish NASUWT.",
+      "source_ids": ["marsh_vol5", "mrc_nasuwt", "co_annual_report_1976"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Including Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "seifert_teacher_militancy",
+      "author": "Seifert, R.V.",
+      "title": "Teacher Militancy: A History of Teacher Strikes 1896-1987",
+      "year": 1987,
+      "publisher": "Falmer Press"
+    },
+    {
+      "source_id": "mrc_nasuwt",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "NASUWT Archive Collection (MSS.394)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1976",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1976",
+      "year": 1977,
+      "publisher": "HMSO"
+    }
+  ]
+}

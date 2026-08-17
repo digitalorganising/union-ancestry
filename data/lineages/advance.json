@@ -1,0 +1,53 @@
+{
+  "affiliate_id": "advance",
+  "canonical_name": "Advance",
+  "short_name": "Advance",
+  "nodes": [
+    {
+      "id": "advance",
+      "canonical_name": "Advance",
+      "short_name": "Advance",
+      "other_names": [
+        "Abbey National Staff Association (ANSA, 1978-2002)",
+        "Advance - The Union for Santander Staff"
+      ],
+      "founded_year": 1978,
+      "founded_date": "1978-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "586T",
+      "mrc_warwick_ref": "Advance Archives, Tring",
+      "sector": ["Retail Banking", "Branch Staff", "Operations & Head Office", "Santander UK / Abbey National"],
+      "headquarters_historical": "2nd Floor, 16-17 Upper Square, Isleworth, Middlesex TW7 7HN / Tring, Herts",
+      "summary": "Founded in 1978 as the Abbey National Staff Association (ANSA) to represent employees of the Abbey National Building Society. Renamed Advance in 2002, holding sole recognition for non-management staff across Santander UK. Affiliated to the TUC in 2004.",
+      "source_ids": ["marsh_vol1", "advance_union_history", "co_annual_report_2004"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol1",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 1 (Non-Manual Unions, Banking)",
+      "volume": 1,
+      "year": 1980,
+      "publisher": "Gower Press"
+    },
+    {
+      "source_id": "advance_union_history",
+      "author": "Advance Union",
+      "title": "A History of Advance: From Abbey National to Santander UK",
+      "year": 2018,
+      "publisher": "Advance"
+    },
+    {
+      "source_id": "co_annual_report_2004",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2004",
+      "year": 2005,
+      "publisher": "HMSO"
+    }
+  ]
+}

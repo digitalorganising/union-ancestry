@@ -1,0 +1,59 @@
+{
+  "affiliate_id": "poa",
+  "canonical_name": "POA",
+  "short_name": "POA",
+  "nodes": [
+    {
+      "id": "poa",
+      "canonical_name": "POA",
+      "short_name": "POA",
+      "other_names": [
+        "Prison Officers' Association",
+        "The Professional Trades Union for Prison, Correctional & Secure Psychiatric Workers"
+      ],
+      "founded_year": 1939,
+      "founded_date": "1939-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "257T",
+      "mrc_warwick_ref": "MSS.205",
+      "sector": ["Prison Officers", "Secure Psychiatric Hospital Nurses (Broadmoor, Rampton, Ashworth)", "Private Custodial Officers", "Prison Operational Support"],
+      "headquarters_historical": "Cronin House, 245 Church Street, Edmonton, London N9 9HW",
+      "summary": "Founded in 1939 following the relaxation of Police Act 1919 restrictions against prison warder unionization. Represents prison officers, special hospital nursing staff, and custodial operatives across England, Wales, Scotland, and Northern Ireland. Affiliated to the TUC in 1992.",
+      "source_ids": ["marsh_vol5", "thomas_curtain_of_silence", "mrc_poa", "co_annual_report_1992"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "thomas_curtain_of_silence",
+      "author": "Thomas, J.E.",
+      "title": "The English Prison Officer since 1850: A Study in Conflict",
+      "year": 1972,
+      "publisher": "Routledge & Kegan Paul"
+    },
+    {
+      "source_id": "mrc_poa",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Prison Officers' Association Archive (MSS.205)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1992",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1992",
+      "year": 1993,
+      "publisher": "HMSO"
+    }
+  ]
+}

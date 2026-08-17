@@ -1,0 +1,118 @@
+{
+  "affiliate_id": "equity",
+  "canonical_name": "Equity",
+  "short_name": "Equity",
+  "nodes": [
+    {
+      "id": "equity",
+      "canonical_name": "Equity",
+      "short_name": "Equity",
+      "other_names": [
+        "British Actors' Equity Association (1930-2005)",
+        "Equity - Incorporating the Variety Artistes' Federation"
+      ],
+      "founded_year": 1930,
+      "founded_date": "1930-12-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "071T",
+      "mrc_warwick_ref": "MSS.183",
+      "sector": ["Actors & Actresses", "Theatre Performers", "Variety & Circus Artistes", "Dancers & Choreographers", "Voice Artists", "Stage Managers"],
+      "headquarters_historical": "Guild House, Upper St Martin's Lane, London WC2H 9EG",
+      "summary": "Founded in London on 1 December 1930 by Godfrey Tearle, Lewis Casson, and Sybil Thorndike following the collapse of the Actors' Association. Absorbed the Variety Artistes' Federation (VAF) in 1967, establishing standard collective agreements across the West End, regional repertory theatre, the BBC, ITV, and British cinema.",
+      "source_ids": ["marsh_vol4", "mrc_equity", "sanderson_from_irving_to_olivier", "co_annual_report_1967"]
+    },
+    {
+      "id": "actors_assoc_1891",
+      "canonical_name": "Actors' Association",
+      "short_name": "AA",
+      "other_names": [],
+      "founded_year": 1891,
+      "founded_date": "1891-01-01",
+      "dissolved_year": 1930,
+      "dissolved_date": "1930-12-01",
+      "fate": "Reconstituted as the British Actors' Equity Association",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "MSS.183/AA",
+      "sector": ["Stage Actors", "Touring Theatre Companies"],
+      "headquarters_historical": "London",
+      "summary": "Founded in 1891 by Sir Henry Irving to represent theatrical performers, establishing early standard contracts before dissolving and reconstituting as Equity in 1930.",
+      "source_ids": ["marsh_vol4", "sanderson_from_irving_to_olivier"]
+    },
+    {
+      "id": "vaf_1906",
+      "canonical_name": "Variety Artistes' Federation",
+      "short_name": "VAF",
+      "other_names": [],
+      "founded_year": 1906,
+      "founded_date": "1906-02-18",
+      "dissolved_year": 1967,
+      "dissolved_date": "1967-01-01",
+      "fate": "Amalgamated into Equity",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "1378T",
+      "mrc_warwick_ref": "MSS.183/VA",
+      "sector": ["Music Hall Performers", "Variety Artistes", "Comedians", "Magicians", "Circus Performers"],
+      "headquarters_historical": "18 Charing Cross Road, London WC2",
+      "summary": "Founded in London in 1906 by music hall performers led by Joe O'Gorman and Albert Chevalier. Led the historic 1907 'Music Hall War' strike against theatrical syndicates, amalgamating into Equity in 1967.",
+      "source_ids": ["marsh_vol4", "mrc_equity"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-equity-foundation-1930",
+      "event_type": "AMALGAMATION",
+      "year": 1930,
+      "exact_date": "1930-12-01",
+      "source_union_ids": ["actors_assoc_1891"],
+      "target_union_id": "equity",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The Actors' Association reconstituted at the Duke of York's Theatre, London, to establish the British Actors' Equity Association.",
+      "source_ids": ["marsh_vol4", "sanderson_from_irving_to_olivier"]
+    },
+    {
+      "event_id": "ev-vaf-equity-merger-1967",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 1967,
+      "exact_date": "1967-01-01",
+      "source_union_ids": ["vaf_1906"],
+      "target_union_id": "equity",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The Variety Artistes' Federation (VAF) transferred engagements to Equity, creating Equity's Variety Artistes section.",
+      "source_ids": ["marsh_vol4", "mrc_equity", "co_annual_report_1967"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Transport, Distribution, Media, Entertainment)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "sanderson_from_irving_to_olivier",
+      "author": "Sanderson, Michael",
+      "title": "From Irving to Olivier: A Social History of the Acting Profession in England 1880-1983",
+      "year": 1984,
+      "publisher": "Athlone Press"
+    },
+    {
+      "source_id": "mrc_equity",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Equity / Variety Artistes' Federation Archive (MSS.183)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1967",
+      "author": "Chief Registrar of Friendly Societies",
+      "title": "Report of the Chief Registrar of Friendly Societies: Trade Unions 1967",
+      "year": 1968,
+      "publisher": "HMSO"
+    }
+  ]
+}

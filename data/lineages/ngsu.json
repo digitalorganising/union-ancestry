@@ -1,0 +1,83 @@
+{
+  "affiliate_id": "ngsu",
+  "canonical_name": "Nationwide Group Staff Union",
+  "short_name": "NGSU",
+  "nodes": [
+    {
+      "id": "ngsu",
+      "canonical_name": "Nationwide Group Staff Union",
+      "short_name": "NGSU",
+      "other_names": [
+        "Nationwide Building Society Staff Association (1970-1990)",
+        "Nationwide Anglia Staff Association (NASA, 1987-1990)"
+      ],
+      "founded_year": 1970,
+      "founded_date": "1970-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "715T",
+      "mrc_warwick_ref": "NGSU Archives, Middleton Cheney",
+      "sector": ["Building Society Branch Staff", "Mortgage Operations", "Head Office & IT", "Nationwide Building Society"],
+      "headquarters_historical": "Middleton Farmhouse, 37 Main Road, Middleton Cheney, Banbury, Oxon OX17 2QT",
+      "summary": "Traced to the 1970 founding of the Nationwide Staff Association. Merged with the Anglia Staff Association following the 1987 Nationwide Anglia merger, adopting the title Nationwide Group Staff Union (NGSU) in 1990. Affiliated to the TUC in 2001, holding sole collective bargaining recognition for over 12,000 employees of the world's largest building society.",
+      "source_ids": ["marsh_vol1", "ngsu_history", "co_annual_report_2001"]
+    },
+    {
+      "id": "anglia_sa_1978",
+      "canonical_name": "Anglia Building Society Staff Association",
+      "short_name": "ABSSA",
+      "other_names": [],
+      "founded_year": 1978,
+      "founded_date": "1978-01-01",
+      "dissolved_year": 1990,
+      "dissolved_date": "1990-01-01",
+      "fate": "Amalgamated into the Nationwide Group Staff Union (NGSU)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "NGSU Archives",
+      "sector": ["Building Society Staff", "Northampton & East Midlands Branches"],
+      "headquarters_historical": "Northampton",
+      "summary": "Founded in 1978 to represent staff of the Anglia Building Society (formerly Northampton Town & County), merging into NGSU in 1990 following the creation of Nationwide Anglia.",
+      "source_ids": ["marsh_vol1", "ngsu_history"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-ngsu-1990-merger",
+      "event_type": "AMALGAMATION",
+      "year": 1990,
+      "exact_date": "1990-01-01",
+      "source_union_ids": ["anglia_sa_1978"],
+      "target_union_id": "ngsu",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The Nationwide Staff Association and the Anglia Staff Association amalgamated to create the unified Nationwide Group Staff Union (NGSU).",
+      "source_ids": ["marsh_vol1", "ngsu_history", "co_annual_report_2001"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol1",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 1 (Building Societies, Banking)",
+      "volume": 1,
+      "year": 1980,
+      "publisher": "Gower Press"
+    },
+    {
+      "source_id": "ngsu_history",
+      "author": "Nationwide Group Staff Union",
+      "title": "Fifty Years of Representation: The Story of NGSU",
+      "year": 2020,
+      "publisher": "NGSU"
+    },
+    {
+      "source_id": "co_annual_report_2001",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2001",
+      "year": 2002,
+      "publisher": "HMSO"
+    }
+  ]
+}

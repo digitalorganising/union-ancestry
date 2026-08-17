@@ -1,0 +1,102 @@
+{
+  "affiliate_id": "wggb",
+  "canonical_name": "Writers' Guild of Great Britain",
+  "short_name": "WGGB",
+  "nodes": [
+    {
+      "id": "wggb",
+      "canonical_name": "Writers' Guild of Great Britain",
+      "short_name": "WGGB",
+      "other_names": [
+        "Television and Screen Writers' Guild (TSWG, 1959-1964)"
+      ],
+      "founded_year": 1959,
+      "founded_date": "1959-05-13",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "116T",
+      "mrc_warwick_ref": "WGGB Archives, London / British Film Institute (BFI)",
+      "sector": ["Television & Film Screenwriters", "Playwrights & Theatre Authors", "Radio Dramatists", "Videogame Narrative Designers", "Book Authors & Novelists"],
+      "headquarters_historical": "134 Tooley Street, London SE1 2TU / 430 Edgware Road, London W2",
+      "summary": "Formed on 13 May 1959 by the amalgamation of the Screenwriters' Association (f. 1937) and the Radio and Television Writers' Association (f. 1947) as the Television and Screen Writers' Guild. Renamed the Writers' Guild of Great Britain in 1964 to organize playwrights, authors, and videogame narrative writers. Affiliated to the TUC in 1972.",
+      "source_ids": ["marsh_vol4", "wggb_jubilee_history", "co_annual_report_1975"]
+    },
+    {
+      "id": "swa_1937",
+      "canonical_name": "Screenwriters' Association",
+      "short_name": "SWA",
+      "other_names": [
+        "British Screen and Television Writers' Association (1955-1959)"
+      ],
+      "founded_year": 1937,
+      "founded_date": "1937-01-01",
+      "dissolved_year": 1959,
+      "dissolved_date": "1959-05-13",
+      "fate": "Amalgamated into the Television and Screen Writers' Guild (WGGB)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "BFI National Archive / WGGB Archives",
+      "sector": ["Film Screenwriters", "Scenario Writers"],
+      "headquarters_historical": "London",
+      "summary": "Founded in 1937 in London by film dramatists (including J.B. Priestley, Frank Launder, and Sidney Gilliat) to protect screenwriting screen credits and terms, merging into the Guild in 1959.",
+      "source_ids": ["marsh_vol4", "wggb_jubilee_history"]
+    },
+    {
+      "id": "rtwa_1947",
+      "canonical_name": "Radio and Television Writers' Association",
+      "short_name": "RTWA",
+      "other_names": [],
+      "founded_year": 1947,
+      "founded_date": "1947-01-01",
+      "dissolved_year": 1959,
+      "dissolved_date": "1959-05-13",
+      "fate": "Amalgamated into the Television and Screen Writers' Guild (WGGB)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "WGGB Archives",
+      "sector": ["Radio Dramatists", "Early Broadcast Scriptwriters"],
+      "headquarters_historical": "London",
+      "summary": "Founded in 1947 under the auspices of the Society of Authors to negotiate broadcast script fees with the BBC, uniting with the Screenwriters in 1959.",
+      "source_ids": ["marsh_vol4", "wggb_jubilee_history"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-wggb-1959-amalgamation",
+      "event_type": "AMALGAMATION",
+      "year": 1959,
+      "exact_date": "1959-05-13",
+      "source_union_ids": ["swa_1937", "rtwa_1947"],
+      "target_union_id": "wggb",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The Screenwriters' Association and the Radio and Television Writers' Association amalgamated to form the Television and Screen Writers' Guild (later WGGB).",
+      "source_ids": ["marsh_vol4", "wggb_jubilee_history"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Media, Entertainment, Publishing)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "wggb_jubilee_history",
+      "author": "Writers' Guild of Great Britain",
+      "title": "Fifty Years of the Writers' Guild of Great Britain 1959-2009",
+      "year": 2009,
+      "publisher": "WGGB"
+    },
+    {
+      "source_id": "co_annual_report_1975",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1975",
+      "year": 1976,
+      "publisher": "HMSO"
+    }
+  ]
+}

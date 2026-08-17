@@ -1,0 +1,58 @@
+{
+  "affiliate_id": "fbu",
+  "canonical_name": "Fire Brigades Union",
+  "short_name": "FBU",
+  "nodes": [
+    {
+      "id": "fbu",
+      "canonical_name": "Fire Brigades Union",
+      "short_name": "FBU",
+      "other_names": [
+        "Firemen's Trade Union (1918-1930)"
+      ],
+      "founded_year": 1918,
+      "founded_date": "1918-08-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "332T",
+      "mrc_warwick_ref": "MSS.346",
+      "sector": ["Wholetime Firefighters", "Retained (On-Call) Firefighters", "Emergency Fire Control Staff", "Fire Service Officers"],
+      "headquarters_historical": "Bradley House, 68 Coombe Road, Kingston upon Thames, Surrey KT2 7AE",
+      "summary": "Founded in London in August 1918 as the Firemen's Trade Union by Captain George Gamble and Jim Bradley following the 1918 London emergency services dispute. Renamed FBU in 1930, organizing through the London Blitz, nationalisation into the National Fire Service (1941-1948), and major national disputes in 1977 and 2002.",
+      "source_ids": ["marsh_vol5", "bailey_firefighters_union", "radford_fbu_history", "mrc_fbu"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "bailey_firefighters_union",
+      "author": "Bailey, Victor",
+      "title": "Forged in Fire: The History of the Fire Brigades Union",
+      "year": 1992,
+      "publisher": "Lawrence & Wishart"
+    },
+    {
+      "source_id": "radford_fbu_history",
+      "author": "Radford, F.H.",
+      "title": "Fetch the Engine: The History of the Fire Brigade Service and the FBU",
+      "year": 1951,
+      "publisher": "FBU"
+    },
+    {
+      "source_id": "mrc_fbu",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Fire Brigades Union Archive Collection (MSS.346)",
+      "year": 2024
+    }
+  ]
+}

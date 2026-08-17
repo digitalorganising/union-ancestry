@@ -1,0 +1,79 @@
+{
+  "affiliate_id": "naht",
+  "canonical_name": "National Association of Head Teachers",
+  "short_name": "NAHT",
+  "nodes": [
+    {
+      "id": "naht",
+      "canonical_name": "National Association of Head Teachers",
+      "short_name": "NAHT",
+      "other_names": ["National Association of Head Teachers (NAHT The Leaders' Community)"],
+      "founded_year": 1897,
+      "founded_date": "1897-10-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "590T",
+      "mrc_warwick_ref": "MSS.520",
+      "sector": ["Headteachers", "Deputy Heads", "School Principals", "Special School Leaders", "Early Years Leaders"],
+      "headquarters_historical": "1 Heath Square, Boltro Road, Haywards Heath, West Sussex RH16 1BL",
+      "summary": "Founded in October 1897 through the federation of head teacher associations in London, Birmingham, Manchester, and Liverpool, developing into the UK's principal union and professional association for school leaders and headteachers. Affiliated to the TUC in 2014.",
+      "source_ids": ["marsh_vol5", "mrc_naht", "co_annual_report_2014"]
+    },
+    {
+      "id": "lhta_1888",
+      "canonical_name": "London Head Teachers' Association",
+      "short_name": "LHTA",
+      "other_names": ["Metropolitan Head Teachers' Association"],
+      "founded_year": 1888,
+      "founded_date": "1888-01-01",
+      "dissolved_year": 1897,
+      "dissolved_date": "1897-10-01",
+      "fate": "Founding constituent of the National Association of Head Teachers (NAHT)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "MSS.520",
+      "sector": ["London School Board Headteachers"],
+      "headquarters_historical": "London",
+      "summary": "Pioneering metropolitan headteachers' association established in 1888 under the London School Board, acting as the primary catalyst for the national confederation in 1897.",
+      "source_ids": ["marsh_vol5", "mrc_naht"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-naht-foundation-1897",
+      "event_type": "AMALGAMATION",
+      "year": 1897,
+      "exact_date": "1897-10-01",
+      "source_union_ids": ["lhta_1888"],
+      "target_union_id": "naht",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The London Head Teachers' Association united with regional associations in Birmingham, Manchester, and Leeds to form the National Association of Head Teachers (NAHT).",
+      "source_ids": ["marsh_vol5", "mrc_naht"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Including Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "mrc_naht",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "National Association of Head Teachers Archive (MSS.520)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_2014",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2014",
+      "year": 2015,
+      "publisher": "HMSO"
+    }
+  ]
+}

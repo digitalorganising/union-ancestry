@@ -1,0 +1,56 @@
+{
+  "affiliate_id": "nuj",
+  "canonical_name": "National Union of Journalists",
+  "short_name": "NUJ",
+  "nodes": [
+    {
+      "id": "nuj",
+      "canonical_name": "National Union of Journalists",
+      "short_name": "NUJ",
+      "other_names": [],
+      "founded_year": 1907,
+      "founded_date": "1907-03-30",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "353T",
+      "mrc_warwick_ref": "MSS.543 / NUJ Archives, Headland House",
+      "sector": ["National & Local Newspapers", "Broadcasting Newsrooms (BBC, ITV, Sky)", "Digital & Online Journalism", "Press Photographers", "Sub-Editors & Magazine Staff", "Book Publishing"],
+      "headquarters_historical": "Headland House, 72 Acton Street, London WC1X 9NB",
+      "summary": "Founded in Birmingham on 30 March 1907 by working provincial newspaper reporters led by William Watts (Manchester) who rejected the Institute of Journalists' employer-dominated structure. Represents professional journalists across the UK and Ireland, defending press freedom, editorial independence, and the NUJ Code of Conduct.",
+      "source_ids": ["marsh_vol4", "bundock_national_union_of_journalists", "mrc_nuj", "co_annual_report_1975"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Transport, Distribution, Media, Entertainment)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "bundock_national_union_of_journalists",
+      "author": "Bundock, Clement J.",
+      "title": "The National Union of Journalists: A Jubilee History 1907-1957",
+      "year": 1957,
+      "publisher": "Oxford University Press"
+    },
+    {
+      "source_id": "mrc_nuj",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "National Union of Journalists Archive Collection (MSS.543)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1975",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1975",
+      "year": 1976,
+      "publisher": "HMSO"
+    }
+  ]
+}

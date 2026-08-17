@@ -1,0 +1,58 @@
+{
+  "affiliate_id": "napo",
+  "canonical_name": "National Association of Probation Officers",
+  "short_name": "NAPO",
+  "nodes": [
+    {
+      "id": "napo",
+      "canonical_name": "National Association of Probation Officers",
+      "short_name": "NAPO",
+      "other_names": [
+        "Napo - The Trade Union and Professional Association for Family Court and Probation Staff"
+      ],
+      "founded_year": 1912,
+      "founded_date": "1912-12-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "538T",
+      "mrc_warwick_ref": "MSS.428 / Modern Records Centre, Warwick",
+      "sector": ["Probation Officers", "Probation Support Staff", "Cafcass Family Court Guardians", "Criminal Justice Practitioners"],
+      "headquarters_historical": "Boat House, 160 Falcon Road, London SW11 2LN / 3-4 Chivalry Road, London SW11 1HT",
+      "summary": "Founded in December 1912 in London following the Probation of Offenders Act 1907. Evolved from an association of Police Court Missionaries into the certified trade union and professional body representing probation officers, youth justice teams, and Cafcass family court practitioners. Affiliated to the TUC in 2002.",
+      "source_ids": ["marsh_vol5", "bochel_probation_officers", "mrc_napo", "co_annual_report_2002"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Justice, Probation, Social Services)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "bochel_probation_officers",
+      "author": "Bochel, Dorothy",
+      "title": "Probation and After-Care: Its Development in England and Wales",
+      "year": 1976,
+      "publisher": "Scottish Academic Press"
+    },
+    {
+      "source_id": "mrc_napo",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "National Association of Probation Officers Archive Collection (MSS.428)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_2002",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2002",
+      "year": 2003,
+      "publisher": "HMSO"
+    }
+  ]
+}

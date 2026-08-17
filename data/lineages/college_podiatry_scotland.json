@@ -1,0 +1,53 @@
+{
+  "affiliate_id": "college_podiatry_scotland",
+  "canonical_name": "Association of Principal Fire Officers",
+  "short_name": "APFO",
+  "nodes": [
+    {
+      "id": "college_podiatry_scotland",
+      "canonical_name": "Association of Principal Fire Officers",
+      "short_name": "APFO",
+      "other_names": [
+        "Chief Fire Officers' Association (Trade Union Section)",
+        "APFO"
+      ],
+      "founded_year": 1948,
+      "founded_date": "1948-04-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "512T",
+      "mrc_warwick_ref": "APFO Archives, Tamworth / Kingston",
+      "sector": ["Chief Fire Officers", "Deputy & Assistant Chief Fire Officers", "Brigade Strategic Directors"],
+      "headquarters_historical": "9-11 Upper Grosvenor Road, Tunbridge Wells, Kent TN1 2DU / Bradley House, Kingston upon Thames",
+      "summary": "Founded in 1948 upon the de-nationalisation of the National Fire Service and the return to local authority fire brigades under the Fire Services Act 1947. Represents the senior operational command structure of UK Fire and Rescue Services (Chief Fire Officers and Principal Officers). Affiliated to the TUC.",
+      "source_ids": ["marsh_vol5", "co_annual_report_1975", "radford_fetch_the_engine"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Emergency Services, Fire)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "radford_fetch_the_engine",
+      "author": "Radford, F.H.",
+      "title": "Fetch the Engine: The History of the Fire Service",
+      "year": 1951,
+      "publisher": "FBU"
+    },
+    {
+      "source_id": "co_annual_report_1975",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1975",
+      "year": 1976,
+      "publisher": "HMSO"
+    }
+  ]
+}

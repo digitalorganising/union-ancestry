@@ -1,0 +1,101 @@
+{
+  "affiliate_id": "aegis",
+  "canonical_name": "Aegis",
+  "short_name": "Aegis",
+  "nodes": [
+    {
+      "id": "aegis",
+      "canonical_name": "Aegis the Union",
+      "short_name": "Aegis",
+      "other_names": [
+        "Scottish Equitable Staff Association (1971-2008)",
+        "Aegis"
+      ],
+      "founded_year": 1971,
+      "founded_date": "1971-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "777T",
+      "mrc_warwick_ref": "Aegis Archives, Edinburgh",
+      "sector": ["Pensions & Investments", "Life Assurance", "Financial Services Administration", "AEGON UK / Yorkshire Building Society / Atos"],
+      "headquarters_historical": "Aegon House, Lochside Crescent, Edinburgh Park, Edinburgh EH12 9SE",
+      "summary": "Founded in 1971 as the Scottish Equitable Staff Association. Renamed Aegis the Union in 2008 following integration into AEGON UK, subsequently merging with the Yorkshire Independent Staff Association (YISA) and SURGE (Skipton Building Society) in 2014. Affiliated to the TUC in 2008.",
+      "source_ids": ["marsh_vol1", "aegis_union_history", "co_annual_report_2008"]
+    },
+    {
+      "id": "yisa_1973",
+      "canonical_name": "Yorkshire Independent Staff Association",
+      "short_name": "YISA",
+      "other_names": ["Yorkshire Building Society Staff Association (1973-1996)"],
+      "founded_year": 1973,
+      "founded_date": "1973-01-01",
+      "dissolved_year": 2014,
+      "dissolved_date": "2014-01-01",
+      "fate": "Amalgamated into Aegis the Union",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "709T",
+      "mrc_warwick_ref": "Aegis Archives",
+      "sector": ["Building Society Staff", "Mortgage Operations"],
+      "headquarters_historical": "Bradford, Yorkshire",
+      "summary": "Founded in 1973 to represent staff of the Yorkshire Building Society, merging into Aegis the Union in 2014.",
+      "source_ids": ["marsh_vol1", "aegis_union_history"]
+    },
+    {
+      "id": "surge_1978",
+      "canonical_name": "SURGE",
+      "short_name": "SURGE",
+      "other_names": ["Skipton Union Representing Group Employees", "Skipton Building Society Staff Association (1978-2004)"],
+      "founded_year": 1978,
+      "founded_date": "1978-01-01",
+      "dissolved_year": 2014,
+      "dissolved_date": "2014-01-01",
+      "fate": "Amalgamated into Aegis the Union",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "698T",
+      "mrc_warwick_ref": "Aegis Archives",
+      "sector": ["Building Society Staff", "Financial Services"],
+      "headquarters_historical": "Skipton, North Yorkshire",
+      "summary": "Founded in 1978 as the Skipton Building Society Staff Association, rebranding as SURGE in 2004 and merging into Aegis the Union in 2014.",
+      "source_ids": ["marsh_vol1", "aegis_union_history"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-yisa-surge-aegis-merger-2014",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 2014,
+      "exact_date": "2014-01-01",
+      "source_union_ids": ["yisa_1973", "surge_1978"],
+      "target_union_id": "aegis",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "The Yorkshire Independent Staff Association (YISA) and SURGE (Skipton Building Society) transferred engagements to Aegis the Union.",
+      "source_ids": ["marsh_vol1", "aegis_union_history"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol1",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 1 (Insurance & Financial Services)",
+      "volume": 1,
+      "year": 1980,
+      "publisher": "Gower Press"
+    },
+    {
+      "source_id": "aegis_union_history",
+      "author": "Aegis the Union",
+      "title": "Aegis: Our Story and Growth in Financial Services",
+      "year": 2019,
+      "publisher": "Aegis"
+    },
+    {
+      "source_id": "co_annual_report_2008",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2008",
+      "year": 2009,
+      "publisher": "HMSO"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "affiliate_id": "usdaw",
+  "canonical_name": "Union of Shop, Distributive and Allied Workers",
+  "short_name": "USDAW",
+  "nodes": [
+    {
+      "id": "usdaw",
+      "canonical_name": "Union of Shop, Distributive and Allied Workers",
+      "short_name": "USDAW",
+      "other_names": [],
+      "founded_year": 1947,
+      "founded_date": "1947-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "384T",
+      "mrc_warwick_ref": "MSS.275",
+      "sector": ["Retail & Supermarkets", "Commercial Warehousing & Logistics", "Food Processing", "Chemical & Pharmaceutical Manufacturing", "Co-operative Societies"],
+      "headquarters_historical": "Voyager Building, 2 Furness Quay, Salford Quays, Manchester M50 3XZ / Oakley, 188 Wilmslow Road, Fallowfield, Manchester M14 6LJ",
+      "summary": "Formed on 1 January 1947 through the amalgamation of NUDAW and NAUSAWC, creating Britain's dominant retail and commercial distributive trade union with over 350,000 members.",
+      "source_ids": ["marsh_vol4", "mrc_usdaw", "co_annual_report_1947", "richardson_history_of_usdaw"]
+    },
+    {
+      "id": "nudaw_1921",
+      "canonical_name": "National Union of Distributive and Allied Workers",
+      "short_name": "NUDAW",
+      "other_names": [],
+      "founded_year": 1921,
+      "founded_date": "1921-01-01",
+      "dissolved_year": 1947,
+      "dissolved_date": "1947-01-01",
+      "fate": "Amalgamated with NAUSAWC to form USDAW",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "1777T",
+      "mrc_warwick_ref": "MSS.275/NU",
+      "sector": ["Co-operative Retail Staff", "Wholesale Distributive Staff", "Food Processing"],
+      "headquarters_historical": "Oakley, 122 Wilmslow Road, Fallowfield, Manchester",
+      "summary": "Formed on 1 January 1921 through the merger of the Amalgamated Union of Co-operative Employees (AUCE) and the National Warehouse and General Workers' Union. Led by Joseph Hallsworth and John Jagger.",
+      "source_ids": ["marsh_vol4", "richardson_history_of_usdaw", "mrc_usdaw"]
+    },
+    {
+      "id": "auce_1891",
+      "canonical_name": "Amalgamated Union of Co-operative Employees",
+      "short_name": "AUCE",
+      "other_names": ["Manchester and District Co-operative Employees' Association (1891-1895)"],
+      "founded_year": 1891,
+      "founded_date": "1891-01-01",
+      "dissolved_year": 1921,
+      "dissolved_date": "1921-01-01",
+      "fate": "Amalgamated with NWGWU to form NUDAW",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "949T",
+      "mrc_warwick_ref": "MSS.275/AU",
+      "sector": ["Co-operative Store Assistants", "Co-operative Bakers", "Delivery Draymen"],
+      "headquarters_historical": "Long Millgate, Manchester",
+      "summary": "Founded in Manchester in 1891 by Robert Halstead and Thomas Wilson to organize staff in consumer co-operative retail societies, establishing minimum wage scales for shopworkers.",
+      "source_ids": ["marsh_vol4", "richardson_history_of_usdaw"]
+    },
+    {
+      "id": "nwgu_1911",
+      "canonical_name": "National Warehouse and General Workers' Union",
+      "short_name": "NWGWU",
+      "other_names": ["Liverpool Warehouse Workers"],
+      "founded_year": 1911,
+      "founded_date": "1911-08-01",
+      "dissolved_year": 1921,
+      "dissolved_date": "1921-01-01",
+      "fate": "Amalgamated with AUCE to form NUDAW",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "1490T",
+      "mrc_warwick_ref": "MSS.275",
+      "sector": ["Port Warehousemen", "Cotton & Grain Warehouse Workers", "Cold Storage Staff"],
+      "headquarters_historical": "Spekeland Buildings, 22 Canning Place, Liverpool",
+      "summary": "Founded in Liverpool during the 1911 transport strikes to organize commercial dock warehousemen and storage labourers across the Mersey.",
+      "source_ids": ["marsh_vol4", "mrc_usdaw"]
+    },
+    {
+      "id": "nausawc_1891",
+      "canonical_name": "National Amalgamated Union of Shop Assistants, Warehousemen and Clerks",
+      "short_name": "NAUSAWC",
+      "other_names": [
+        "National Union of Shop Assistants (1891-1898)",
+        "The Shop Assistants' Union"
+      ],
+      "founded_year": 1891,
+      "founded_date": "1891-03-01",
+      "dissolved_year": 1947,
+      "dissolved_date": "1947-01-01",
+      "fate": "Amalgamated with NUDAW to form USDAW",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "737T",
+      "mrc_warwick_ref": "MSS.275/SA",
+      "sector": ["Private Retail Counter Clerks", "Drapery Assistants", "Department Store Staff"],
+      "headquarters_historical": "Dilke House, Malet Street, London WC1E 7JA",
+      "summary": "Founded in London in 1891 by William Johnson to fight the oppressive 'living-in' system (where shop assistants were forced to reside in employer-owned dormitories under severe curfews and fines). Led by P.C. Hoffman and J.R. Leslie.",
+      "source_ids": ["marsh_vol4", "hoffman_they_also_serve", "mrc_usdaw"]
+    },
+    {
+      "id": "subaw_1888",
+      "canonical_name": "Scottish Union of Bakers and Allied Workers",
+      "short_name": "SUBAW",
+      "other_names": [
+        "Operative Bakers' National Federal Union of Scotland (1888-1919)",
+        "Scottish Union of Bakers, Confectioners, and Bakery Workers"
+      ],
+      "founded_year": 1888,
+      "founded_date": "1888-01-01",
+      "dissolved_year": 1978,
+      "dissolved_date": "1978-01-01",
+      "fate": "Amalgamated into USDAW",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "22T(S)",
+      "mrc_warwick_ref": "MSS.275/BA",
+      "sector": ["Scottish Bakery Workers", "Industrial Bread Plant Operatives", "Confectioners"],
+      "headquarters_historical": "Baxterlee, 127 Fergus Drive, Glasgow",
+      "summary": "Formed in 1888 in Glasgow by uniting Scottish municipal operative bakers' trade societies, transferring into USDAW in 1978.",
+      "source_ids": ["marsh_vol4", "mrc_usdaw"]
+    },
+    {
+      "id": "naco_1917",
+      "canonical_name": "National Association of Co-operative Officials",
+      "short_name": "NACO",
+      "other_names": ["National Union of Co-operative Officials (1917-1970)"],
+      "founded_year": 1917,
+      "founded_date": "1917-01-01",
+      "dissolved_year": 2017,
+      "dissolved_date": "2017-01-01",
+      "fate": "Transferred engagements to USDAW",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "1650T",
+      "mrc_warwick_ref": "MSS.275/CO",
+      "sector": ["Co-operative General Managers", "Departmental Buyers", "Co-op Secretaries"],
+      "headquarters_historical": "Coronation House, 4 Long Millgate, Manchester",
+      "summary": "Founded in 1917 to represent managerial, executive, and administrative officials across regional retail Co-operative Societies, transferring into USDAW in 2017.",
+      "source_ids": ["marsh_vol4", "mrc_usdaw", "co_annual_report_2017"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-nudaw-1921-merger",
+      "event_type": "AMALGAMATION",
+      "year": 1921,
+      "exact_date": "1921-01-01",
+      "source_union_ids": ["auce_1891", "nwgu_1911"],
+      "target_union_id": "nudaw_1921",
+      "statutory_basis": "Trade Union (Amalgamation) Act 1917",
+      "description": "The Amalgamated Union of Co-operative Employees and the National Warehouse and General Workers' Union amalgamated to form NUDAW.",
+      "source_ids": ["marsh_vol4", "richardson_history_of_usdaw"]
+    },
+    {
+      "event_id": "ev-usdaw-1947-amalgamation",
+      "event_type": "AMALGAMATION",
+      "year": 1947,
+      "exact_date": "1947-01-01",
+      "source_union_ids": ["nudaw_1921", "nausawc_1891"],
+      "target_union_id": "usdaw",
+      "statutory_basis": "Societies (Miscellaneous Provisions) Act 1940",
+      "description": "NUDAW and NAUSAWC completed their historic amalgamation on 1 January 1947 to establish the Union of Shop, Distributive and Allied Workers (USDAW).",
+      "source_ids": ["marsh_vol4", "richardson_history_of_usdaw", "co_annual_report_1947"]
+    },
+    {
+      "event_id": "ev-subaw-usdaw-1978",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 1978,
+      "exact_date": "1978-01-01",
+      "source_union_ids": ["subaw_1888"],
+      "target_union_id": "usdaw",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The Scottish Union of Bakers and Allied Workers transferred engagements into USDAW.",
+      "source_ids": ["marsh_vol4", "mrc_usdaw"]
+    },
+    {
+      "event_id": "ev-naco-usdaw-2017",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 2017,
+      "exact_date": "2017-01-01",
+      "source_union_ids": ["naco_1917"],
+      "target_union_id": "usdaw",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "The National Association of Co-operative Officials transferred engagements to USDAW.",
+      "source_ids": ["marsh_vol4", "mrc_usdaw", "co_annual_report_2017"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Transport, Distribution, Media, Entertainment)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing",
+      "notes": "Comprehensive documentation of the AUCE, NAUSAWC, NUDAW, SUBAW, and USDAW lines of descent."
+    },
+    {
+      "source_id": "richardson_history_of_usdaw",
+      "author": "Richardson, William",
+      "title": "A Union of Many Trades: The History of USDAW",
+      "year": 1979,
+      "publisher": "USDAW"
+    },
+    {
+      "source_id": "hoffman_they_also_serve",
+      "author": "Hoffman, P.C.",
+      "title": "They Also Serve: The Story of the Shop Worker",
+      "year": 1949,
+      "publisher": "Porcupine Press"
+    },
+    {
+      "source_id": "mrc_usdaw",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "USDAW Archive Collection (MSS.275)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1947",
+      "author": "Chief Registrar of Friendly Societies",
+      "title": "Report of the Chief Registrar of Friendly Societies: Trade Unions 1947",
+      "year": 1948,
+      "publisher": "HMSO"
+    },
+    {
+      "source_id": "co_annual_report_2017",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2017",
+      "year": 2018,
+      "publisher": "HMSO"
+    }
+  ]
+}

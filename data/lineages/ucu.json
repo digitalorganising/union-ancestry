@@ -1,0 +1,231 @@
+{
+  "affiliate_id": "ucu",
+  "canonical_name": "University and College Union",
+  "short_name": "UCU",
+  "nodes": [
+    {
+      "id": "ucu",
+      "canonical_name": "University and College Union",
+      "short_name": "UCU",
+      "other_names": [],
+      "founded_year": 2006,
+      "founded_date": "2006-06-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "792T",
+      "mrc_warwick_ref": "MSS.521 / MSS.264",
+      "sector": ["Higher Education", "Further Education", "Academic Researchers", "Adult & Prison Education"],
+      "headquarters_historical": "Carlow Street, London NW1 7LH",
+      "summary": "Formed on 1 June 2006 by the amalgamation of the Association of University Teachers (AUT) and the National Association of Teachers in Further and Higher Education (NATFHE), creating the largest post-school education union in the world with over 120,000 members.",
+      "source_ids": ["marsh_vol5", "mrc_ucu", "co_annual_report_2006", "perkin_key_profession"]
+    },
+    {
+      "id": "aut",
+      "canonical_name": "Association of University Teachers",
+      "short_name": "AUT",
+      "other_names": ["Association of University Lecturers (1919-1920)"],
+      "founded_year": 1919,
+      "founded_date": "1919-06-01",
+      "dissolved_year": 2006,
+      "dissolved_date": "2006-06-01",
+      "fate": "Amalgamated with NATFHE to form the University and College Union (UCU)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "409T",
+      "mrc_warwick_ref": "MSS.264",
+      "sector": ["University Professors", "Lecturers", "Academic Researchers", "University Librarians & Computing Staff"],
+      "headquarters_historical": "Egmont House, 25-31 Tavistock Place, London WC1H 9UT",
+      "summary": "Founded in June 1919 by Prof. R. Douglas Laurie and colleagues at Aberystwyth, Bristol, and Manchester to represent university teaching and research staff, establishing national academic salary scales and defending university autonomy.",
+      "source_ids": ["marsh_vol5", "perkin_key_profession", "mrc_aut"]
+    },
+    {
+      "id": "saut_1922",
+      "canonical_name": "Scottish Association of University Teachers",
+      "short_name": "SAUT",
+      "other_names": ["Association of University Teachers (Scotland)"],
+      "founded_year": 1922,
+      "founded_date": "1922-01-01",
+      "dissolved_year": 1949,
+      "dissolved_date": "1949-01-01",
+      "fate": "Integrated into the British AUT as its Scottish Section",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "MSS.264",
+      "sector": ["Scottish Universities", "Ancient University Lecturers"],
+      "headquarters_historical": "Edinburgh & Glasgow",
+      "summary": "Formed across St Andrews, Glasgow, Aberdeen, and Edinburgh universities to navigate distinct Scottish higher education statutes, integrating into AUT in 1949 as AUT(S).",
+      "source_ids": ["marsh_vol5", "perkin_key_profession"]
+    },
+    {
+      "id": "natfhe",
+      "canonical_name": "National Association of Teachers in Further and Higher Education",
+      "short_name": "NATFHE",
+      "other_names": [],
+      "founded_year": 1976,
+      "founded_date": "1976-01-01",
+      "dissolved_year": 2006,
+      "dissolved_date": "2006-06-01",
+      "fate": "Amalgamated with AUT to form the University and College Union (UCU)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "580T",
+      "mrc_warwick_ref": "MSS.521",
+      "sector": ["Further Education Colleges", "Polytechnics", "Higher Education Colleges", "Teacher Training Colleges"],
+      "headquarters_historical": "27 Britannia Street, London WC1X 9JP",
+      "summary": "Formed on 1 January 1976 through the merger of the Association of Teachers in Technical Institutions (ATTI) and the Association of Teachers in Colleges and Departments of Education (ATCDE). Represented lecturers in FE colleges, polytechnics, and post-1992 universities.",
+      "source_ids": ["marsh_vol5", "mrc_natfhe", "cantor_further_education"]
+    },
+    {
+      "id": "atti_1904",
+      "canonical_name": "Association of Teachers in Technical Institutions",
+      "short_name": "ATTI",
+      "other_names": [],
+      "founded_year": 1904,
+      "founded_date": "1904-10-22",
+      "dissolved_year": 1976,
+      "dissolved_date": "1976-01-01",
+      "fate": "Amalgamated with ATCDE to create NATFHE",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "412T",
+      "mrc_warwick_ref": "MSS.521/AT",
+      "sector": ["Technical Colleges", "Mechanics' Institutes", "Polytechnic Lecturers"],
+      "headquarters_historical": "Hamilton House, Mabledon Place, London WC1",
+      "summary": "Founded in 1904 to represent teachers in technical colleges, polytechnics, and evening institutes, leading the defense of vocational education and technical teacher status.",
+      "source_ids": ["marsh_vol5", "mrc_natfhe"]
+    },
+    {
+      "id": "atcde_1943",
+      "canonical_name": "Association of Teachers in Colleges and Departments of Education",
+      "short_name": "ATCDE",
+      "other_names": [],
+      "founded_year": 1943,
+      "founded_date": "1943-01-01",
+      "dissolved_year": 1976,
+      "dissolved_date": "1976-01-01",
+      "fate": "Amalgamated with ATTI to create NATFHE",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "413T",
+      "mrc_warwick_ref": "MSS.521/CD",
+      "sector": ["Teacher Training Colleges", "University Departments of Education"],
+      "headquarters_historical": "3 Crawford Place, London W1",
+      "summary": "Formed in 1943 by the merger of the Training College Association (f. 1891) and the Council of Principals of Training Colleges, organizing academic staff training future schoolteachers.",
+      "source_ids": ["marsh_vol5", "mrc_natfhe"]
+    },
+    {
+      "id": "tca_1891",
+      "canonical_name": "Training College Association",
+      "short_name": "TCA",
+      "other_names": ["Association of Teachers in Training Colleges"],
+      "founded_year": 1891,
+      "founded_date": "1891-01-01",
+      "dissolved_year": 1943,
+      "dissolved_date": "1943-01-01",
+      "fate": "Amalgamated with Council of Principals to form ATCDE",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "MSS.521/CD",
+      "sector": ["Normal Schools", "Teacher Training College Lecturers"],
+      "headquarters_historical": "London",
+      "summary": "Pioneering late-Victorian body for academic tutors in residential teacher training colleges across the UK.",
+      "source_ids": ["marsh_vol5", "mrc_natfhe"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-atcde-merger-1943",
+      "event_type": "AMALGAMATION",
+      "year": 1943,
+      "exact_date": "1943-01-01",
+      "source_union_ids": ["tca_1891"],
+      "target_union_id": "atcde_1943",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The Training College Association merged with the Council of Principals to establish the Association of Teachers in Colleges and Departments of Education (ATCDE).",
+      "source_ids": ["marsh_vol5", "mrc_natfhe"]
+    },
+    {
+      "event_id": "ev-saut-aut-integration-1949",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 1949,
+      "exact_date": "1949-01-01",
+      "source_union_ids": ["saut_1922"],
+      "target_union_id": "aut",
+      "statutory_basis": "Societies (Miscellaneous Provisions) Act 1940",
+      "description": "The Scottish Association of University Teachers integrated into the British Association of University Teachers (AUT), establishing the autonomous AUT(S) structure.",
+      "source_ids": ["marsh_vol5", "perkin_key_profession"]
+    },
+    {
+      "event_id": "ev-natfhe-amalgamation-1976",
+      "event_type": "AMALGAMATION",
+      "year": 1976,
+      "exact_date": "1976-01-01",
+      "source_union_ids": ["atti_1904", "atcde_1943"],
+      "target_union_id": "natfhe",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The Association of Teachers in Technical Institutions (ATTI) and the Association of Teachers in Colleges and Departments of Education (ATCDE) amalgamated to form NATFHE.",
+      "source_ids": ["marsh_vol5", "mrc_natfhe", "cantor_further_education"]
+    },
+    {
+      "event_id": "ev-ucu-amalgamation-2006",
+      "event_type": "AMALGAMATION",
+      "year": 2006,
+      "exact_date": "2006-06-01",
+      "source_union_ids": ["aut", "natfhe"],
+      "target_union_id": "ucu",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "The Association of University Teachers (AUT) and the National Association of Teachers in Further and Higher Education (NATFHE) amalgamated on 1 June 2006 to establish the University and College Union (UCU).",
+      "source_ids": ["marsh_vol5", "mrc_ucu", "co_annual_report_2006"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Including Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "perkin_key_profession",
+      "author": "Perkin, Harold",
+      "title": "Key Profession: The History of the Association of University Teachers",
+      "year": 1969,
+      "publisher": "Routledge & Kegan Paul",
+      "notes": "The standard scholarly history of university academic unionism in the UK."
+    },
+    {
+      "source_id": "cantor_further_education",
+      "author": "Cantor, Leonard M. and Roberts, I.F.",
+      "title": "Further Education in England and Wales",
+      "year": 1972,
+      "publisher": "Routledge",
+      "notes": "Details the development of technical and further education teachers' organizations (ATTI and ATCDE)."
+    },
+    {
+      "source_id": "mrc_ucu",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "University and College Union Archive Collection",
+      "year": 2024
+    },
+    {
+      "source_id": "mrc_aut",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Association of University Teachers Archive (MSS.264)",
+      "year": 2024
+    },
+    {
+      "source_id": "mrc_natfhe",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "NATFHE / ATTI / ATCDE Archive Collection (MSS.521)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_2006",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2006",
+      "year": 2007,
+      "publisher": "HMSO",
+      "notes": "Statutory registration record of the amalgamation of AUT (409T) and NATFHE (580T) into UCU (792T)."
+    }
+  ]
+}

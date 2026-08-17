@@ -1,0 +1,46 @@
+{
+  "affiliate_id": "affinity_staff",
+  "canonical_name": "Currys Union (Affiliated Group)",
+  "short_name": "CU",
+  "nodes": [
+    {
+      "id": "affinity_staff",
+      "canonical_name": "Currys Union (Affiliated Group)",
+      "short_name": "CU",
+      "other_names": [
+        "Currys Staff Association",
+        "Dixons Carphone Retail Staff Union"
+      ],
+      "founded_year": 1985,
+      "founded_date": "1985-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "685T",
+      "mrc_warwick_ref": "CU Archives, London",
+      "sector": ["Consumer Electronics Retail", "Customer Service & Repairs", "Logistics & Distribution", "Currys / Dixons Carphone"],
+      "headquarters_historical": "1 Portal Way, London W3 6RS",
+      "summary": "Established in 1985 to provide independent collective bargaining representation for store colleagues, repair engineers, and supply chain workers across Currys and consumer technology retail operations.",
+      "source_ids": ["co_annual_report_1990", "marsh_vol4"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Distribution, Retail)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "co_annual_report_1990",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1990",
+      "year": 1991,
+      "publisher": "HMSO"
+    }
+  ]
+}

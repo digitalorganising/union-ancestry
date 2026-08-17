@@ -1,0 +1,50 @@
+{
+  "affiliate_id": "bda",
+  "canonical_name": "British Dietetic Association",
+  "short_name": "BDA",
+  "nodes": [
+    {
+      "id": "bda",
+      "canonical_name": "British Dietetic Association",
+      "short_name": "BDA",
+      "other_names": [],
+      "founded_year": 1936,
+      "founded_date": "1936-01-24",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "588T",
+      "mrc_warwick_ref": "BDA Archives, Birmingham",
+      "sector": ["Registered Dietitians", "Clinical Nutritionists", "Dietetic Support Workers", "Public Health Nutritionists"],
+      "headquarters_historical": "3rd Floor, Interchange Place, 151-165 Edmund Street, Birmingham B3 2TA",
+      "summary": "Founded on 24 January 1936 at St Thomas' Hospital, London, by hospital dietitians to advance the science of human nutrition and clinical dietetics. Registered as a trade union under the Trade Union and Labour Relations Act 1974 and affiliated to the TUC in 2003, representing over 10,000 dietetic practitioners.",
+      "source_ids": ["marsh_vol5", "bda_jubilee_history", "co_annual_report_2003"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Health, Allied Health Professionals)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "bda_jubilee_history",
+      "author": "British Dietetic Association",
+      "title": "Fifty Years of the British Dietetic Association 1936-1986",
+      "year": 1986,
+      "publisher": "BDA"
+    },
+    {
+      "source_id": "co_annual_report_2003",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2003",
+      "year": 2004,
+      "publisher": "HMSO"
+    }
+  ]
+}

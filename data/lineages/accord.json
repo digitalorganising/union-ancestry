@@ -1,0 +1,83 @@
+{
+  "affiliate_id": "accord",
+  "canonical_name": "Accord",
+  "short_name": "Accord",
+  "nodes": [
+    {
+      "id": "accord",
+      "canonical_name": "Accord",
+      "short_name": "Accord",
+      "other_names": [
+        "Halifax Building Society Staff Association (HBSSA, 1978-1994)",
+        "Independent Union of Halifax Staff (IUHS, 1994-2002)",
+        "Accord - The Union for Financial Services Staff"
+      ],
+      "founded_year": 1978,
+      "founded_date": "1978-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "592T",
+      "mrc_warwick_ref": "MSS.451 / Accord Archives, Simmons Court",
+      "sector": ["Retail Banking", "Mortgage Operations", "Customer Contact Centres", "Commercial Banking (Lloyds Banking Group / TSB / HBOS)"],
+      "headquarters_historical": "Simmons Court, Simmonsing, High Wycombe, Bucks HP14 3UX",
+      "summary": "Founded in 1978 by John Simmons as the Halifax Building Society Staff Association (HBSSA). Renamed IUHS in 1994, absorbed the Leeds Permanent Building Society Staff Association in 1995, renamed Accord in 2002, and affiliated to the TUC in 2003, representing over 22,000 members across Lloyds Banking Group and TSB.",
+      "source_ids": ["marsh_vol1", "mrc_accord", "co_annual_report_2003"]
+    },
+    {
+      "id": "lpbssa_1975",
+      "canonical_name": "Leeds Permanent Building Society Staff Association",
+      "short_name": "LPBSSA",
+      "other_names": [],
+      "founded_year": 1975,
+      "founded_date": "1975-01-01",
+      "dissolved_year": 1995,
+      "dissolved_date": "1995-01-01",
+      "fate": "Transferred engagements to the Independent Union of Halifax Staff (Accord)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "Accord Archives",
+      "sector": ["Building Society Staff", "Mortgage Processing"],
+      "headquarters_historical": "Leeds",
+      "summary": "Founded in 1975 to represent staff of the Leeds Permanent Building Society, merging into IUHS (Accord) upon the 1995 Halifax-Leeds Permanent merger.",
+      "source_ids": ["marsh_vol1", "mrc_accord"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-leeds-halifax-staff-1995",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 1995,
+      "exact_date": "1995-01-01",
+      "source_union_ids": ["lpbssa_1975"],
+      "target_union_id": "accord",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "The Leeds Permanent Building Society Staff Association transferred engagements to the Independent Union of Halifax Staff (Accord).",
+      "source_ids": ["marsh_vol1", "mrc_accord"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol1",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 1 (Non-Manual Unions, Banking)",
+      "volume": 1,
+      "year": 1980,
+      "publisher": "Gower Press"
+    },
+    {
+      "source_id": "mrc_accord",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Accord / Halifax Staff Association Archive (MSS.451)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_2003",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2003",
+      "year": 2004,
+      "publisher": "HMSO"
+    }
+  ]
+}

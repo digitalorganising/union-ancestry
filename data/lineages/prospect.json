@@ -1,0 +1,269 @@
+{
+  "affiliate_id": "prospect",
+  "canonical_name": "Prospect",
+  "short_name": "Prospect",
+  "nodes": [
+    {
+      "id": "prospect",
+      "canonical_name": "Prospect",
+      "short_name": "Prospect",
+      "other_names": [],
+      "founded_year": 2001,
+      "founded_date": "2001-11-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "771T",
+      "mrc_warwick_ref": "MSS.378 / MSS.89 / MSS.119",
+      "sector": ["Engineers & Scientists", "Energy & Nuclear", "Aviation & Air Traffic Control", "Defence & Heritage", "Telecommunications", "Media, Broadcasting & Theatre (BECTU)"],
+      "headquarters_historical": "New Prospect House, 8 Leake Street, London SE1 7NN",
+      "summary": "Formed on 1 November 2001 by the merger of the Institution of Professionals, Managers and Specialists (IPMS) and the Engineers' and Managers' Association (EMA). Subsequently absorbed Connect (telecommunications professionals) in 2010 and BECTU (media and entertainment) in 2017, representing over 150,000 specialist professionals.",
+      "source_ids": ["marsh_vol1", "marsh_vol4", "marsh_vol5", "mrc_prospect", "co_annual_report_2001", "co_annual_report_2017"]
+    },
+    {
+      "id": "ipms_1919",
+      "canonical_name": "Institution of Professionals, Managers and Specialists",
+      "short_name": "IPMS",
+      "other_names": ["Institution of Professional Civil Servants (IPCS, 1919-1989)"],
+      "founded_year": 1919,
+      "founded_date": "1919-01-01",
+      "dissolved_year": 2001,
+      "dissolved_date": "2001-11-01",
+      "fate": "Amalgamated with EMA to establish Prospect",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "080T",
+      "mrc_warwick_ref": "MSS.378/IP",
+      "sector": ["Government Scientists", "Defence Engineers", "Forensic Scientists", "Heritage Curators", "Air Traffic Controllers"],
+      "headquarters_historical": "75-79 York Road, London SE1 7AQ",
+      "summary": "Founded in 1919 as the Institution of Professional Civil Servants (IPCS) to represent scientific, technical, and specialist professional personnel throughout government departments, research councils, and atomic energy authorities.",
+      "source_ids": ["marsh_vol5", "mrc_prospect"]
+    },
+    {
+      "id": "ema_1913",
+      "canonical_name": "Engineers' and Managers' Association",
+      "short_name": "EMA",
+      "other_names": ["Electrical Power Engineers' Association (EPEA, 1913-1977)"],
+      "founded_year": 1913,
+      "founded_date": "1913-01-01",
+      "dissolved_year": 2001,
+      "dissolved_date": "2001-11-01",
+      "fate": "Amalgamated with IPMS to establish Prospect",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "069T",
+      "mrc_warwick_ref": "MSS.89",
+      "sector": ["Power Station Engineers", "Electricity Grid Managers", "Nuclear Engineers"],
+      "headquarters_historical": "Station House, Fox Lane North, Chertsey, Surrey",
+      "summary": "Founded in 1913 as the Electrical Power Engineers' Association (EPEA) to organize qualified engineers in power generation and electricity supply boards across the UK.",
+      "source_ids": ["marsh_vol1", "mrc_prospect"]
+    },
+    {
+      "id": "connect_1920",
+      "canonical_name": "Connect",
+      "short_name": "Connect",
+      "other_names": [
+        "Society of Post Office Engineering Inspectors (1920-1932)",
+        "Society of Telecommunications Engineers (STE, 1970-1990)",
+        "Society of Telecom Executives (1990-2000)"
+      ],
+      "founded_year": 1920,
+      "founded_date": "1920-01-01",
+      "dissolved_year": 2010,
+      "dissolved_date": "2010-01-01",
+      "fate": "Transferred engagements to Prospect",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "098T",
+      "mrc_warwick_ref": "MSS.119",
+      "sector": ["Telecoms Engineers", "BT Managers", "Communications Specialists"],
+      "headquarters_historical": "30 St George's Road, Wimbledon, London SW19 4BD",
+      "summary": "Founded in 1920 for technical inspectors in the Post Office Engineering Department. Evolved into the union for managers and professionals across British Telecom and modern digital communications networks, transferring to Prospect in 2010.",
+      "source_ids": ["marsh_vol1", "mrc_prospect"]
+    },
+    {
+      "id": "bectu_1991",
+      "canonical_name": "Broadcasting, Entertainment, Cinematograph and Theatre Union",
+      "short_name": "BECTU",
+      "other_names": [],
+      "founded_year": 1991,
+      "founded_date": "1991-01-01",
+      "dissolved_year": 2017,
+      "dissolved_date": "2017-01-01",
+      "fate": "Transferred engagements to Prospect, becoming the BECTU Sector",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "721T",
+      "mrc_warwick_ref": "MSS.154",
+      "sector": ["Film & TV Crew", "BBC & Independent Broadcasting", "Theatre Technicians", "Cinema Staff"],
+      "headquarters_historical": "373-377 Clapham Road, London SW9 9BC",
+      "summary": "Formed in 1991 by the merger of ACTT and BETA, representing technical, production, and craft personnel across British film, television, theatre, and live entertainment. Transferred into Prospect in 2017.",
+      "source_ids": ["marsh_vol4", "mrc_bectu", "co_annual_report_2017"]
+    },
+    {
+      "id": "actt_1933",
+      "canonical_name": "Association of Cinematograph, Television and Allied Technicians",
+      "short_name": "ACTT",
+      "other_names": ["Association of Cine-Technicians (1933-1956)"],
+      "founded_year": 1933,
+      "founded_date": "1933-05-01",
+      "dissolved_year": 1991,
+      "dissolved_date": "1991-01-01",
+      "fate": "Amalgamated with BETA to form BECTU",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "049T",
+      "mrc_warwick_ref": "MSS.154/ACT",
+      "sector": ["Film Directors", "Cinematographers", "TV Editors", "Sound Recordists"],
+      "headquarters_historical": "111 Wardour Street, Soho, London W1V 4AY",
+      "summary": "Founded in 1933 in Soho by George Elvin and British film crew. Famous for establishing strong closed-shop studio agreements and representing ITV and independent television production technicians.",
+      "source_ids": ["marsh_vol4", "mrc_bectu"]
+    },
+    {
+      "id": "beta_1984",
+      "canonical_name": "Broadcasting and Entertainment Trades Alliance",
+      "short_name": "BETA",
+      "other_names": [],
+      "founded_year": 1984,
+      "founded_date": "1984-01-01",
+      "dissolved_year": 1991,
+      "dissolved_date": "1991-01-01",
+      "fate": "Amalgamated with ACTT to form BECTU",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "609T",
+      "mrc_warwick_ref": "MSS.154/BET",
+      "sector": ["BBC Staff", "Theatre Ushers", "Stagehands", "Projectionists"],
+      "headquarters_historical": "181-185 Wardour Street, London W1",
+      "summary": "Formed in 1984 by the merger of the Association of Broadcasting Staff (ABS, f. 1940 as the BBC Staff Association) and NATTKE (f. 1890).",
+      "source_ids": ["marsh_vol4", "mrc_bectu"]
+    },
+    {
+      "id": "nattke_1890",
+      "canonical_name": "National Association of Theatrical, Television and Kine Employees",
+      "short_name": "NATTKE",
+      "other_names": [
+        "National Association of Theatrical Stage Employees (1890-1936)",
+        "National Association of Theatrical and Kine Employees (1936-1970)"
+      ],
+      "founded_year": 1890,
+      "founded_date": "1890-01-01",
+      "dissolved_year": 1984,
+      "dissolved_date": "1984-01-01",
+      "fate": "Amalgamated with ABS to form BETA",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "356T",
+      "mrc_warwick_ref": "MSS.154/NAT",
+      "sector": ["Stagehands", "Flymen", "Wardrobe Mistresses", "Cinema Projectionists", "Box Office Staff"],
+      "headquarters_historical": "155 Kennington Park Road, London SE11",
+      "summary": "Founded in 1890 in London to represent stagehands and theatrical craftspeople, led by Sir Tom O'Brien MP for four decades.",
+      "source_ids": ["marsh_vol4", "mrc_bectu"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-beta-merger-1984",
+      "event_type": "AMALGAMATION",
+      "year": 1984,
+      "exact_date": "1984-01-01",
+      "source_union_ids": ["nattke_1890"],
+      "target_union_id": "beta_1984",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "NATTKE and the Association of Broadcasting Staff (ABS) merged to establish the Broadcasting and Entertainment Trades Alliance (BETA).",
+      "source_ids": ["marsh_vol4", "mrc_bectu"]
+    },
+    {
+      "event_id": "ev-bectu-merger-1991",
+      "event_type": "AMALGAMATION",
+      "year": 1991,
+      "exact_date": "1991-01-01",
+      "source_union_ids": ["actt_1933", "beta_1984"],
+      "target_union_id": "bectu_1991",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "ACTT and BETA amalgamated to create the Broadcasting, Entertainment, Cinematograph and Theatre Union (BECTU).",
+      "source_ids": ["marsh_vol4", "mrc_bectu"]
+    },
+    {
+      "event_id": "ev-prospect-foundation-2001",
+      "event_type": "AMALGAMATION",
+      "year": 2001,
+      "exact_date": "2001-11-01",
+      "source_union_ids": ["ipms_1919", "ema_1913"],
+      "target_union_id": "prospect",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "The Institution of Professionals, Managers and Specialists (IPMS) and the Engineers' and Managers' Association (EMA) amalgamated to establish Prospect.",
+      "source_ids": ["marsh_vol1", "marsh_vol5", "mrc_prospect", "co_annual_report_2001"]
+    },
+    {
+      "event_id": "ev-connect-prospect-2010",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 2010,
+      "exact_date": "2010-01-01",
+      "source_union_ids": ["connect_1920"],
+      "target_union_id": "prospect",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "Connect (telecommunications executives and professionals) transferred engagements into Prospect.",
+      "source_ids": ["marsh_vol1", "mrc_prospect"]
+    },
+    {
+      "event_id": "ev-bectu-prospect-2017",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 2017,
+      "exact_date": "2017-01-01",
+      "source_union_ids": ["bectu_1991"],
+      "target_union_id": "prospect",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "BECTU transferred its engagements into Prospect on 1 January 2017, becoming the autonomous BECTU Sector of Prospect.",
+      "source_ids": ["marsh_vol4", "mrc_bectu", "co_annual_report_2017"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol1",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 1 (Non-Manual Unions)",
+      "volume": 1,
+      "year": 1980,
+      "publisher": "Gower Press"
+    },
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Transport, Distribution, Media, Entertainment)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "mrc_prospect",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Prospect Archive Collection (MSS.378)",
+      "year": 2024
+    },
+    {
+      "source_id": "mrc_bectu",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "BECTU / ACTT / NATTKE Archive Collection (MSS.154)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_2001",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2001",
+      "year": 2002,
+      "publisher": "HMSO",
+      "notes": "Statutory registration record of the amalgamation of IPMS (080T) and EMA (069T) to create Prospect (771T)."
+    },
+    {
+      "source_id": "co_annual_report_2017",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2017",
+      "year": 2018,
+      "publisher": "HMSO",
+      "notes": "Statutory registration record of the transfer of engagements of BECTU (721T) into Prospect (771T)."
+    }
+  ]
+}

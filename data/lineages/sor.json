@@ -1,0 +1,50 @@
+{
+  "affiliate_id": "sor",
+  "canonical_name": "Society of Radiographers",
+  "short_name": "SoR",
+  "nodes": [
+    {
+      "id": "sor",
+      "canonical_name": "Society of Radiographers",
+      "short_name": "SoR",
+      "other_names": [],
+      "founded_year": 1920,
+      "founded_date": "1920-08-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "522T",
+      "mrc_warwick_ref": "SoR Archives / Wellcome Library",
+      "sector": ["Diagnostic Radiographers", "Therapeutic Radiographers (Radiotherapy)", "Sonographers", "Nuclear Medicine Technologists"],
+      "headquarters_historical": "207 Providence Square, Mill Street, London SE1 2EW / 14 Upper Wimpole Street, London W1",
+      "summary": "Founded in August 1920 by pioneering radiologists, medical physicists, and electrical engineers (including Archibald Reid, Robert Knox, and Sir James Mackenzie Davidson) to establish professional standards, radiation protection, and collective bargaining for hospital radiographers. Registered as a trade union and affiliated to the TUC in 1997, representing over 30,000 radiographers and clinical imaging professionals.",
+      "source_ids": ["marsh_vol5", "moody_history_of_society_of_radiographers", "co_annual_report_1997"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Health, Medical Technicians)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "moody_history_of_society_of_radiographers",
+      "author": "Moody, Ian",
+      "title": "A History of the Society of Radiographers 1920-1970",
+      "year": 1970,
+      "publisher": "Society of Radiographers"
+    },
+    {
+      "source_id": "co_annual_report_1997",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1997",
+      "year": 1998,
+      "publisher": "HMSO"
+    }
+  ]
+}

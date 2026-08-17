@@ -1,0 +1,91 @@
+{
+  "affiliate_id": "csp",
+  "canonical_name": "Chartered Society of Physiotherapy",
+  "short_name": "CSP",
+  "nodes": [
+    {
+      "id": "csp",
+      "canonical_name": "Chartered Society of Physiotherapy",
+      "short_name": "CSP",
+      "other_names": [
+        "Society of Trained Masseuses (1894-1900)",
+        "Incorporated Society of Trained Masseuses (1900-1920)",
+        "Chartered Society of Massage and Medical Gymnastics (1920-1944)"
+      ],
+      "founded_year": 1894,
+      "founded_date": "1894-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "503T",
+      "mrc_warwick_ref": "MSS.328 / Wellcome Collection CSP Archive",
+      "sector": ["Chartered Physiotherapists", "Physiotherapy Support Workers", "Rehabilitation Specialists", "NHS & Private Healthcare"],
+      "headquarters_historical": "14 Bedford Row, London WC1R 4ED",
+      "summary": "Founded in London in 1894 by Rosalind Paget, Lucy Robinson, Elizabeth Manley, and Margaret Palmer as the Society of Trained Masseuses. Amalgamated with the Institute of Massage and Remedial Gymnastics in 1920 upon receiving its Royal Charter, renamed CSP in 1944, and affiliated to the TUC in 1994, representing over 60,000 members.",
+      "source_ids": ["marsh_vol5", "wicksteed_growth_of_physiotherapy", "barclay_history_of_csp", "co_annual_report_1994"]
+    },
+    {
+      "id": "imrg_1919",
+      "canonical_name": "Institute of Massage and Remedial Gymnastics",
+      "short_name": "IMRG",
+      "other_names": [],
+      "founded_year": 1919,
+      "founded_date": "1919-01-01",
+      "dissolved_year": 1920,
+      "dissolved_date": "1920-01-01",
+      "fate": "Amalgamated with the Incorporated Society of Trained Masseuses to form the Chartered Society",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "CSP Archive",
+      "sector": ["Remedial Gymnasts", "Physical Rehabilitation Instructors"],
+      "headquarters_historical": "London",
+      "summary": "Formed to represent remedial gymnasts treating wounded soldiers after World War I, amalgamating with the Masseuses in 1920 to receive the Royal Charter.",
+      "source_ids": ["marsh_vol5", "barclay_history_of_csp"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-csp-1920-charter-merger",
+      "event_type": "AMALGAMATION",
+      "year": 1920,
+      "exact_date": "1920-01-01",
+      "source_union_ids": ["imrg_1919"],
+      "target_union_id": "csp",
+      "statutory_basis": "Royal Charter of Incorporation 1920",
+      "description": "The Incorporated Society of Trained Masseuses and the Institute of Massage and Remedial Gymnastics amalgamated to form the Chartered Society of Massage and Medical Gymnastics.",
+      "source_ids": ["marsh_vol5", "barclay_history_of_csp"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Health, Nursing, Physiotherapy)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "wicksteed_growth_of_physiotherapy",
+      "author": "Wicksteed, J.H.",
+      "title": "The Growth of a Profession: The History of the Chartered Society of Physiotherapy 1894-1945",
+      "year": 1948,
+      "publisher": "Edward Arnold"
+    },
+    {
+      "source_id": "barclay_history_of_csp",
+      "author": "Barclay, Jean",
+      "title": "In Good Hands: The History of the Chartered Society of Physiotherapy 1894-1994",
+      "year": 1994,
+      "publisher": "Butterworth-Heinemann"
+    },
+    {
+      "source_id": "co_annual_report_1994",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1994",
+      "year": 1995,
+      "publisher": "HMSO"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "affiliate_id": "ucac",
+  "canonical_name": "Undeb Cenedlaethol Athrawon Cymru",
+  "short_name": "UCAC",
+  "nodes": [
+    {
+      "id": "ucac",
+      "canonical_name": "Undeb Cenedlaethol Athrawon Cymru",
+      "short_name": "UCAC",
+      "other_names": ["National Association of the Teachers of Wales"],
+      "founded_year": 1940,
+      "founded_date": "1940-12-14",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "399T",
+      "mrc_warwick_ref": "National Library of Wales (Llyfrgell Genedlaethol Cymru) / Warwick MSS.525",
+      "sector": ["Welsh Primary Schools", "Welsh Secondary Schools", "Bilingual Education", "Higher & Further Education in Wales"],
+      "headquarters_historical": "Prif Swyddfa UCAC, Ffordd Penglais, Aberystwyth, Ceredigion SY23 2EU",
+      "summary": "Founded in Tywyn on 14 December 1940 by Gwyn M. Daniel and Welsh teachers to defend the professional rights of teachers in Wales, secure the status of Welsh-medium education, and promote a distinct educational system tailored to Wales.",
+      "source_ids": ["marsh_vol5", "williams_ucac", "co_annual_report_1940"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Including Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "williams_ucac",
+      "author": "Williams, Iolo Wyn",
+      "title": "Undeb Cenedlaethol Athrawon Cymru: Hanes Hanner Canrif 1940-1990",
+      "year": 1990,
+      "publisher": "UCAC Aberystwyth"
+    },
+    {
+      "source_id": "co_annual_report_1940",
+      "author": "Chief Registrar of Friendly Societies",
+      "title": "Report of the Chief Registrar of Friendly Societies: Trade Unions",
+      "year": 1941,
+      "publisher": "HMSO"
+    }
+  ]
+}

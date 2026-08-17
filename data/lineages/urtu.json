@@ -1,0 +1,94 @@
+{
+  "affiliate_id": "urtu",
+  "canonical_name": "United Road Transport Union",
+  "short_name": "URTU",
+  "nodes": [
+    {
+      "id": "urtu",
+      "canonical_name": "United Road Transport Union",
+      "short_name": "URTU",
+      "other_names": [
+        "United Carters' Association of England (1890-1912)",
+        "United Carters and Motormen's Association of England (1912-1926)",
+        "United Road Transport Workers' Association of England (1926-1964)"
+      ],
+      "founded_year": 1890,
+      "founded_date": "1890-03-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "380T",
+      "mrc_warwick_ref": "MSS.309",
+      "sector": ["Road Haulage", "HGV Drivers", "Logistics & Warehousing"],
+      "headquarters_historical": "Almond House, Oak Green, Stanley Green Business Park, Cheadle Hulme SK8 6QL",
+      "summary": "Founded in Manchester in 1890 as the United Carters' Association of England during the 'New Unionism' surge to represent horse-carters and draymen. Successfully navigated the technological shift from horses to motor lorries, adopting URTU in 1964 as a specialist haulage union.",
+      "source_ids": ["marsh_vol4", "mrc_urtu", "co_annual_report_1964"]
+    },
+    {
+      "id": "uca_1890",
+      "canonical_name": "United Carters' Association of England",
+      "short_name": "UCA",
+      "other_names": [],
+      "founded_year": 1890,
+      "founded_date": "1890-03-01",
+      "dissolved_year": 1912,
+      "dissolved_date": "1912-01-01",
+      "fate": "Renamed United Carters and Motormen's Association of England",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "380T",
+      "mrc_warwick_ref": "MSS.309",
+      "sector": ["Horse Carters", "Draymen", "Brewery Transport"],
+      "headquarters_historical": "126 Hyde Road, Ardwick, Manchester",
+      "summary": "Established in Manchester by Allen Gee and local carters fighting for maximum 60-hour working weeks and horse welfare standards, registering under the Trade Union Act on 24 November 1890.",
+      "source_ids": ["marsh_vol4", "mrc_urtu"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-rename-motormen-1912",
+      "event_type": "NAME_CHANGE",
+      "year": 1912,
+      "exact_date": "1912-01-01",
+      "source_union_ids": ["uca_1890"],
+      "target_union_id": "urtu",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The United Carters' Association of England renamed to United Carters and Motormen's Association of England to organize commercial motor vehicle drivers.",
+      "source_ids": ["marsh_vol4", "mrc_urtu"]
+    },
+    {
+      "event_id": "ev-rename-urtu-1964",
+      "event_type": "NAME_CHANGE",
+      "year": 1964,
+      "exact_date": "1964-01-01",
+      "source_union_ids": ["urtu"],
+      "target_union_id": "urtu",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The United Road Transport Workers' Association of England formally adopted its modern registered name: United Road Transport Union (URTU).",
+      "source_ids": ["marsh_vol4", "mrc_urtu"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Transport, Distribution, Media, Entertainment)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "mrc_urtu",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "United Road Transport Union Archive (MSS.309)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1964",
+      "author": "Chief Registrar of Friendly Societies",
+      "title": "Report of the Chief Registrar of Friendly Societies for the Year 1964, Part 4: Trade Unions",
+      "year": 1965,
+      "publisher": "HMSO"
+    }
+  ]
+}

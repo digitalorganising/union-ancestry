@@ -1,0 +1,53 @@
+{
+  "affiliate_id": "bostu",
+  "canonical_name": "British Orthoptic Society Trade Union",
+  "short_name": "BOSTU",
+  "nodes": [
+    {
+      "id": "bostu",
+      "canonical_name": "British Orthoptic Society Trade Union",
+      "short_name": "BOSTU",
+      "other_names": [
+        "British Orthoptic Society (BOS, 1937-2000)",
+        "British and Irish Orthoptic Society (BIOS)"
+      ],
+      "founded_year": 1937,
+      "founded_date": "1937-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "708T",
+      "mrc_warwick_ref": "BIOS Archives, London",
+      "sector": ["Orthoptists", "Ophthalmic Technicians", "Vision Scientists", "Paediatric Eye Specialists"],
+      "headquarters_historical": "Salisbury House, Station Road, Cambridge CB1 2LA / Tavistock House North, London WC1H 9HX",
+      "summary": "Founded in 1937 as the British Orthoptic Society by ophthalmic practitioners specializing in binocular vision disorders, ocular motility, and strabismus. Registered as an independent trade union in 1987 and affiliated to the TUC in 2000, representing over 1,500 qualified orthoptists across the NHS.",
+      "source_ids": ["marsh_vol5", "bos_golden_jubilee", "co_annual_report_2000"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Health, Allied Health Professionals)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "bos_golden_jubilee",
+      "author": "British Orthoptic Society",
+      "title": "Golden Jubilee History of the British Orthoptic Society 1937-1987",
+      "year": 1987,
+      "publisher": "BOS"
+    },
+    {
+      "source_id": "co_annual_report_2000",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 2000",
+      "year": 2001,
+      "publisher": "HMSO"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "affiliate_id": "balpa",
+  "canonical_name": "British Airline Pilots Association",
+  "short_name": "BALPA",
+  "nodes": [
+    {
+      "id": "balpa",
+      "canonical_name": "British Airline Pilots Association",
+      "short_name": "BALPA",
+      "other_names": [
+        "British Air Line Pilots' Association"
+      ],
+      "founded_year": 1937,
+      "founded_date": "1937-06-27",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "252T",
+      "mrc_warwick_ref": "MSS.135 / Modern Records Centre, Warwick",
+      "sector": ["Commercial Airline Captains", "First Officers (Pilots)", "Flight Engineers", "Helicopter & Offshore Aviation Pilots"],
+      "headquarters_historical": "BALPA House, 5 Heathrow Boulevard, 278 Bath Road, West Drayton, Middlesex UB7 0DQ",
+      "summary": "Founded on 27 June 1937 in London by commercial aviators (led by Eric Lane-Burslem and Edward Poole) to challenge airline management over flight deck safety, crew fatigue, and the right to collective representation. Affiliated to the TUC in 1943, representing over 85% of commercial airline pilots in the UK across British Airways, easyJet, Ryanair, Virgin Atlantic, and cargo operators.",
+      "source_ids": ["marsh_vol4", "mrc_balpa", "co_annual_report_1975", "balpa_golden_jubilee"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Transport, Aviation)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "mrc_balpa",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "British Air Line Pilots' Association Archive Collection (MSS.135)",
+      "year": 2024
+    },
+    {
+      "source_id": "balpa_golden_jubilee",
+      "author": "British Air Line Pilots' Association",
+      "title": "Fifty Years of Flight Deck Safety: The Story of BALPA 1937-1987",
+      "year": 1987,
+      "publisher": "BALPA"
+    },
+    {
+      "source_id": "co_annual_report_1975",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1975",
+      "year": 1976,
+      "publisher": "HMSO"
+    }
+  ]
+}

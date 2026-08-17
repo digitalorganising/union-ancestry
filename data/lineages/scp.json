@@ -1,0 +1,84 @@
+{
+  "affiliate_id": "scp",
+  "canonical_name": "Society of Chiropodists and Podiatrists",
+  "short_name": "SCP",
+  "nodes": [
+    {
+      "id": "scp",
+      "canonical_name": "Society of Chiropodists and Podiatrists",
+      "short_name": "SCP",
+      "other_names": [
+        "Society of Chiropodists (1912-1993)",
+        "College of Podiatry",
+        "Royal College of Podiatry (2021-Present)"
+      ],
+      "founded_year": 1912,
+      "founded_date": "1912-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "548T",
+      "mrc_warwick_ref": "RCPod Archives, London",
+      "sector": ["Podiatrists", "Chiropodists", "Podiatric Surgeons", "Foot Health Practitioners"],
+      "headquarters_historical": "Quartz House, 207 Providence Square, Mill Street, London SE1 2EW / 1 Fellmongers Path, Tower Bridge Road, London SE1 3LE",
+      "summary": "Founded in 1912 as the Society of Chiropodists, amalgamating with other regional societies in 1945. Registered as an independent trade union and affiliated to the TUC in 1997, representing over 10,000 podiatrists, podiatric surgeons, and foot health clinicians in the NHS and private practice.",
+      "source_ids": ["marsh_vol5", "dagnall_history_of_chiropody", "co_annual_report_1997"]
+    },
+    {
+      "id": "isc_1915",
+      "canonical_name": "Incorporated Society of Chiropodists",
+      "short_name": "ISC",
+      "other_names": ["National Society of Chiropodists"],
+      "founded_year": 1915,
+      "founded_date": "1915-01-01",
+      "dissolved_year": 1945,
+      "dissolved_date": "1945-01-01",
+      "fate": "Amalgamated into the unified Society of Chiropodists",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "RCPod Archives",
+      "sector": ["Chiropodists", "Foot Specialists"],
+      "headquarters_historical": "London",
+      "summary": "Founded in 1915 in London to establish high clinical examination and training standards for chiropodists, amalgamating into the modern unified society in 1945.",
+      "source_ids": ["marsh_vol5", "dagnall_history_of_chiropody"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-scp-1945-unification",
+      "event_type": "AMALGAMATION",
+      "year": 1945,
+      "exact_date": "1945-01-01",
+      "source_union_ids": ["isc_1915"],
+      "target_union_id": "scp",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The Incorporated Society of Chiropodists amalgamated with the Society of Chiropodists and Northern associations to establish the unified Society of Chiropodists.",
+      "source_ids": ["marsh_vol5", "dagnall_history_of_chiropody"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Health, Podiatry)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "dagnall_history_of_chiropody",
+      "author": "Dagnall, J.C.",
+      "title": "A History of Chiropody and the Society of Chiropodists",
+      "year": 1965,
+      "publisher": "British Chiropody Journal"
+    },
+    {
+      "source_id": "co_annual_report_1997",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1997",
+      "year": 1998,
+      "publisher": "HMSO"
+    }
+  ]
+}

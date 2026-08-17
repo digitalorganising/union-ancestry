@@ -1,0 +1,104 @@
+{
+  "affiliate_id": "mu",
+  "canonical_name": "Musicians' Union",
+  "short_name": "MU",
+  "nodes": [
+    {
+      "id": "mu",
+      "canonical_name": "Musicians' Union",
+      "short_name": "MU",
+      "other_names": [],
+      "founded_year": 1893,
+      "founded_date": "1893-10-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "354T",
+      "mrc_warwick_ref": "MSS.527 / MU Archives, London",
+      "sector": ["Symphony & Opera Orchestras", "Session Musicians", "Live Touring Artists", "Music Teachers", "Theatre & West End Pit Musicians"],
+      "headquarters_historical": "33 Palfrey Place, London SW8 1PE / 60-62 Clapham Road, London SW9 0JJ",
+      "summary": "Founded in Manchester in October 1893 as the Amalgamated Musicians' Union (AMU) by Joseph Bevir Williams. Amalgamated with the London-based National Orchestral Union (NOU) in 1921 to form the Musicians' Union (MU), defending recording rights, needle-time broadcasting limits, and live performance standards.",
+      "source_ids": ["marsh_vol4", "mrc_mu", "williamson_cloonan_players_union", "co_annual_report_1921"]
+    },
+    {
+      "id": "amu_1893",
+      "canonical_name": "Amalgamated Musicians' Union",
+      "short_name": "AMU",
+      "other_names": ["Manchester Musicians' Union (1893)"],
+      "founded_year": 1893,
+      "founded_date": "1893-10-01",
+      "dissolved_year": 1921,
+      "dissolved_date": "1921-01-01",
+      "fate": "Amalgamated with NOU to form the Musicians' Union (MU)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "890T",
+      "mrc_warwick_ref": "MSS.527/AM",
+      "sector": ["Provincial Theatre Musicians", "Music Hall Bands", "Orchestral Players"],
+      "headquarters_historical": "135 Moss Lane East, Manchester",
+      "summary": "Founded in Manchester by Joseph Bevir Williams to combat poor wages and unpaid rehearsals in provincial music halls and theatre orchestras.",
+      "source_ids": ["marsh_vol4", "williamson_cloonan_players_union"]
+    },
+    {
+      "id": "nou_1891",
+      "canonical_name": "National Orchestral Union of Professional Musicians",
+      "short_name": "NOU",
+      "other_names": ["National Orchestral Association (1891-1914)"],
+      "founded_year": 1891,
+      "founded_date": "1891-01-01",
+      "dissolved_year": 1921,
+      "dissolved_date": "1921-01-01",
+      "fate": "Amalgamated with AMU to form the Musicians' Union (MU)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "1588T",
+      "mrc_warwick_ref": "MSS.527/NO",
+      "sector": ["London Concert Orchestras", "West End Pit Musicians"],
+      "headquarters_historical": "13-14 Archer Street, Soho, London W",
+      "summary": "Founded in 1891 in Soho, London, to represent classical concert instrumentalists and West End theatre pit players.",
+      "source_ids": ["marsh_vol4", "williamson_cloonan_players_union"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-mu-1921-amalgamation",
+      "event_type": "AMALGAMATION",
+      "year": 1921,
+      "exact_date": "1921-01-01",
+      "source_union_ids": ["amu_1893", "nou_1891"],
+      "target_union_id": "mu",
+      "statutory_basis": "Trade Union (Amalgamation) Act 1917",
+      "description": "The Amalgamated Musicians' Union (AMU) and the National Orchestral Union (NOU) amalgamated on 1 January 1921 to create the unified Musicians' Union (MU).",
+      "source_ids": ["marsh_vol4", "williamson_cloonan_players_union", "co_annual_report_1921"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Transport, Distribution, Media, Entertainment)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "williamson_cloonan_players_union",
+      "author": "Williamson, John and Cloonan, Martin",
+      "title": "Players' Work Time: A History of the British Musicians' Union, 1893-2013",
+      "year": 2016,
+      "publisher": "Manchester University Press"
+    },
+    {
+      "source_id": "mrc_mu",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Musicians' Union Archive Collection (MSS.527)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1921",
+      "author": "Chief Registrar of Friendly Societies",
+      "title": "Report of the Chief Registrar of Friendly Societies: Trade Unions 1921",
+      "year": 1922,
+      "publisher": "HMSO"
+    }
+  ]
+}

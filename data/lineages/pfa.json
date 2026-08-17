@@ -1,0 +1,83 @@
+{
+  "affiliate_id": "pfa",
+  "canonical_name": "Professional Footballers' Association",
+  "short_name": "PFA",
+  "nodes": [
+    {
+      "id": "pfa",
+      "canonical_name": "Professional Footballers' Association",
+      "short_name": "PFA",
+      "other_names": [
+        "Association of Football Players' and Trainers' Union (AFPTU, 1907-1958)",
+        "The Players' Union"
+      ],
+      "founded_year": 1907,
+      "founded_date": "1907-12-02",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "355T",
+      "mrc_warwick_ref": "PFA Archives, Manchester",
+      "sector": ["Professional Footballers (Premier League, EFL Championship, League One, League Two)", "Women's Super League (WSL)", "Academy Scholars"],
+      "headquarters_historical": "20 Oxford Court, Bishopsgate, Manchester M2 3WQ",
+      "summary": "Founded on 2 December 1907 at the Imperial Hotel, Manchester, by Manchester United players Charlie Roberts and Billy Meredith as the Players' Union (AFPTU). Renamed the PFA in 1958, leading historic victories including the 1961 abolition of the maximum wage cap (£20/week) under Jimmy Hill, and George Eastham's 1963 High Court ruling establishing freedom of contract. Affiliated to the TUC in 1995, representing over 5,000 professional footballers.",
+      "source_ids": ["marsh_vol4", "harding_for_the_good_of_the_game", "co_annual_report_1995"]
+    },
+    {
+      "id": "afu_1898",
+      "canonical_name": "Association Footballers' Union",
+      "short_name": "AFU",
+      "other_names": [],
+      "founded_year": 1898,
+      "founded_date": "1898-02-01",
+      "dissolved_year": 1901,
+      "dissolved_date": "1901-01-01",
+      "fate": "Dissolved following Football League opposition; reconstituted as AFPTU in 1907",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "PFA Archives",
+      "sector": ["Professional Footballers"],
+      "headquarters_historical": "Liverpool",
+      "summary": "Pioneering trade union for professional association footballers founded in 1898 in Liverpool by John Cameron, fighting against the retain-and-transfer system and the initial £4/week wage cap before collapsing under Football League pressure.",
+      "source_ids": ["marsh_vol4", "harding_for_the_good_of_the_game"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-pfa-1907-foundation",
+      "event_type": "AMALGAMATION",
+      "year": 1907,
+      "exact_date": "1907-12-02",
+      "source_union_ids": ["afu_1898"],
+      "target_union_id": "pfa",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "Professional footballers reconstituted at the Imperial Hotel, Manchester, to establish the Association of Football Players' and Trainers' Union (later PFA).",
+      "source_ids": ["marsh_vol4", "harding_for_the_good_of_the_game"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol4",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 4 (Transport, Media, Entertainment, Sport)",
+      "volume": 4,
+      "year": 1994,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "harding_for_the_good_of_the_game",
+      "author": "Harding, John",
+      "title": "For the Good of the Game: The Official History of the Professional Footballers' Association",
+      "year": 1991,
+      "publisher": "Robson Books"
+    },
+    {
+      "source_id": "co_annual_report_1995",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1995",
+      "year": 1996,
+      "publisher": "HMSO"
+    }
+  ]
+}

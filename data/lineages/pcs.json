@@ -1,0 +1,312 @@
+{
+  "affiliate_id": "pcs",
+  "canonical_name": "Public and Commercial Services Union",
+  "short_name": "PCS",
+  "nodes": [
+    {
+      "id": "pcs",
+      "canonical_name": "Public and Commercial Services Union",
+      "short_name": "PCS",
+      "other_names": [],
+      "founded_year": 1998,
+      "founded_date": "1998-03-08",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "784T",
+      "mrc_warwick_ref": "MSS.415",
+      "sector": ["Civil Service", "HM Revenue & Customs", "DWP & Jobcentres", "Home Office & Border Force", "Courts & Tribunals", "Privatised Civil Service Agencies"],
+      "headquarters_historical": "160 Falcon Road, Clapham Junction, London SW11 2LN",
+      "summary": "Formed on 8 March 1998 through the amalgamation of the Civil and Public Services Association (CPSA) and the Public Services, Tax and Commerce Union (PTC), creating the dominant trade union for UK civil servants and commercial government contractors with over 180,000 members.",
+      "source_ids": ["marsh_vol5", "mrc_pcs", "co_annual_report_1998", "humphreys_clerks_in_civil_service"]
+    },
+    {
+      "id": "cpsa",
+      "canonical_name": "Civil and Public Services Association",
+      "short_name": "CPSA",
+      "other_names": [
+        "Civil Service Abstractors' Association (1903-1919)",
+        "Civil Service Clerical Association (CSCA, 1919-1969)"
+      ],
+      "founded_year": 1903,
+      "founded_date": "1903-01-01",
+      "dissolved_year": 1998,
+      "dissolved_date": "1998-03-08",
+      "fate": "Amalgamated with PTC to create the Public and Commercial Services Union (PCS)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "055T",
+      "mrc_warwick_ref": "MSS.415/CP",
+      "sector": ["Civil Service Clerical Officers", "Administrative Assistants", "Typists & Data Processors"],
+      "headquarters_historical": "215 Balham High Road, London SW17 7BQ",
+      "summary": "Founded in 1903 as the Abstractors' Association. Led by W.J. Brown and later Alistair Graham and Marion Chambers, the CPSA organized clerical, typist, and administrative staff across all government departments.",
+      "source_ids": ["marsh_vol5", "humphreys_clerks_in_civil_service", "mrc_cpsa"]
+    },
+    {
+      "id": "mlsa_1912",
+      "canonical_name": "Ministry of Labour Staff Association",
+      "short_name": "MLSA",
+      "other_names": ["National Association of Employment Exchange Officers (1912-1924)"],
+      "founded_year": 1912,
+      "founded_date": "1912-01-01",
+      "dissolved_year": 1973,
+      "dissolved_date": "1973-01-01",
+      "fate": "Amalgamated into the CPSA",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "1518T",
+      "mrc_warwick_ref": "MSS.415/CP",
+      "sector": ["Employment Exchange Clerks", "Ministry of Labour Officers"],
+      "headquarters_historical": "244 London Road, Morden, Surrey",
+      "summary": "Founded in 1912 following the establishment of national Labour Exchanges under the National Insurance Act 1911. Transferred into CPSA in 1973.",
+      "source_ids": ["marsh_vol5", "mrc_cpsa"]
+    },
+    {
+      "id": "ptc_1996",
+      "canonical_name": "Public Services, Tax and Commerce Union",
+      "short_name": "PTC",
+      "other_names": [],
+      "founded_year": 1996,
+      "founded_date": "1996-01-01",
+      "dissolved_year": 1998,
+      "dissolved_date": "1998-03-08",
+      "fate": "Amalgamated with CPSA to form PCS",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "754T",
+      "mrc_warwick_ref": "MSS.415/PT",
+      "sector": ["Tax Inspectors & Collectors", "Executive Officers", "Support & Minor Grades", "Customs & Excise"],
+      "headquarters_historical": "50 Southwark Street, London SE1 1UN",
+      "summary": "Formed on 1 January 1996 by the amalgamation of the Inland Revenue Staff Federation (IRSF) and the National Union of Civil and Public Servants (NUCPS).",
+      "source_ids": ["marsh_vol5", "mrc_ptc", "co_annual_report_1996"]
+    },
+    {
+      "id": "irsf_1938",
+      "canonical_name": "Inland Revenue Staff Federation",
+      "short_name": "IRSF",
+      "other_names": [],
+      "founded_year": 1938,
+      "founded_date": "1938-01-01",
+      "dissolved_year": 1996,
+      "dissolved_date": "1996-01-01",
+      "fate": "Amalgamated with NUCPS to form PTC",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "079T",
+      "mrc_warwick_ref": "MSS.415/IR",
+      "sector": ["Inland Revenue Clerks", "Tax Officers", "Valuation Staff", "Tax Collectors"],
+      "headquarters_historical": "Douglas Houghton House, 231 Vauxhall Bridge Road, London SW1V 1EH",
+      "summary": "Formed in 1938 by the merger of the Association of Officers of Taxes (f. 1901) and the National Association of Assessors and Collectors of Taxes. Led by Douglas Houghton (later Baron Houghton of Sowerby) and Clive Brooke.",
+      "source_ids": ["marsh_vol5", "mrc_ptc"]
+    },
+    {
+      "id": "taxes_assoc_1901",
+      "canonical_name": "Association of Officers of Taxes",
+      "short_name": "AOT",
+      "other_names": ["Surveyors' Clerks' Association (1901-1910)"],
+      "founded_year": 1901,
+      "founded_date": "1901-01-01",
+      "dissolved_year": 1938,
+      "dissolved_date": "1938-01-01",
+      "fate": "Amalgamated to establish the Inland Revenue Staff Federation (IRSF)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "MSS.415/IR",
+      "sector": ["Tax Surveyors' Clerks", "Inland Revenue Clerical"],
+      "headquarters_historical": "London",
+      "summary": "Pioneering early 20th-century staff association for tax assessment clerks across the United Kingdom.",
+      "source_ids": ["marsh_vol5", "mrc_ptc"]
+    },
+    {
+      "id": "voca_1904",
+      "canonical_name": "Valuation Office Clerical Association",
+      "short_name": "VOCA",
+      "other_names": [],
+      "founded_year": 1904,
+      "founded_date": "1904-01-01",
+      "dissolved_year": 1938,
+      "dissolved_date": "1938-01-01",
+      "fate": "Amalgamated into the Inland Revenue Staff Federation (IRSF)",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": null,
+      "mrc_warwick_ref": "MSS.415/IR",
+      "sector": ["Valuation Office Clerks", "Rating & Assessment Staff"],
+      "headquarters_historical": "London",
+      "summary": "Formed in 1904 to represent clerical officers in the Valuation Office of the Inland Revenue, merging into the IRSF in 1938.",
+      "source_ids": ["marsh_vol5", "mrc_ptc"]
+    },
+    {
+      "id": "nucps_1988",
+      "canonical_name": "National Union of Civil and Public Servants",
+      "short_name": "NUCPS",
+      "other_names": [],
+      "founded_year": 1988,
+      "founded_date": "1988-01-01",
+      "dissolved_year": 1996,
+      "dissolved_date": "1996-01-01",
+      "fate": "Amalgamated with IRSF to create PTC",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "710T",
+      "mrc_warwick_ref": "MSS.415/NU",
+      "sector": ["Civil Service Executive Grades", "Custodial & Support Staff", "Departmental Officers"],
+      "headquarters_historical": "124-130 Southwark Street, London SE1 0TU",
+      "summary": "Formed in 1988 through the merger of the Civil Service Union (CSU) and the Society of Civil and Public Servants (SCPS). Led by Leslie Christie and John Sheldon.",
+      "source_ids": ["marsh_vol5", "mrc_ptc", "co_annual_report_1988"]
+    },
+    {
+      "id": "csu_1917",
+      "canonical_name": "Civil Service Union",
+      "short_name": "CSU",
+      "other_names": [
+        "Government Minor Grades Association (1917-1930)",
+        "Government Service Minor Grades Association (1930-1944)"
+      ],
+      "founded_year": 1917,
+      "founded_date": "1917-01-01",
+      "dissolved_year": 1988,
+      "dissolved_date": "1988-01-01",
+      "fate": "Amalgamated with SCPS to form NUCPS",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "058T",
+      "mrc_warwick_ref": "MSS.415/CS",
+      "sector": ["Messengers", "Security Guards", "Cleaners", "Museum Wardens", "Instructional Officers"],
+      "headquarters_historical": "5 Praed Street, London W2",
+      "summary": "Founded in 1917 to represent non-clerical manual and minor grades in government offices, growing to organize instructional staff, security, and museum custodians.",
+      "source_ids": ["marsh_vol5", "mrc_ptc"]
+    },
+    {
+      "id": "scps_1893",
+      "canonical_name": "Society of Civil and Public Servants",
+      "short_name": "SCPS",
+      "other_names": [
+        "Association of Executive Officers of the Civil Service (1893-1930)",
+        "Society of Civil Servants (1930-1976)"
+      ],
+      "founded_year": 1893,
+      "founded_date": "1893-01-01",
+      "dissolved_year": 1988,
+      "dissolved_date": "1988-01-01",
+      "fate": "Amalgamated with CSU to form NUCPS",
+      "is_current_tuc_affiliate": false,
+      "co_registration_number": "097T",
+      "mrc_warwick_ref": "MSS.415/SC",
+      "sector": ["Executive Officers", "Higher Executive Officers", "Senior Executive Officers"],
+      "headquarters_historical": "124-126 Southwark Street, London SE1",
+      "summary": "Founded in 1893 to represent the middle-management Executive Class of the Civil Service, managing operational delivery across ministries.",
+      "source_ids": ["marsh_vol5", "mrc_ptc"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-irsf-foundation-1938",
+      "event_type": "AMALGAMATION",
+      "year": 1938,
+      "exact_date": "1938-01-01",
+      "source_union_ids": ["taxes_assoc_1901", "voca_1904"],
+      "target_union_id": "irsf_1938",
+      "statutory_basis": "Trade Union Act 1871",
+      "description": "The Association of Officers of Taxes, the National Association of Assessors and Collectors of Taxes, and the Valuation Office Clerical Association amalgamated to create the Inland Revenue Staff Federation (IRSF).",
+      "source_ids": ["marsh_vol5", "mrc_ptc"]
+    },
+    {
+      "event_id": "ev-mlsa-cpsa-transfer-1973",
+      "event_type": "TRANSFER_OF_ENGAGEMENTS",
+      "year": 1973,
+      "exact_date": "1973-01-01",
+      "source_union_ids": ["mlsa_1912"],
+      "target_union_id": "cpsa",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The Ministry of Labour Staff Association transferred engagements into the CPSA.",
+      "source_ids": ["marsh_vol5", "mrc_cpsa"]
+    },
+    {
+      "event_id": "ev-nucps-merger-1988",
+      "event_type": "AMALGAMATION",
+      "year": 1988,
+      "exact_date": "1988-01-01",
+      "source_union_ids": ["csu_1917", "scps_1893"],
+      "target_union_id": "nucps_1988",
+      "statutory_basis": "Trade Union (Amalgamations, etc.) Act 1964",
+      "description": "The Civil Service Union (CSU) and the Society of Civil and Public Servants (SCPS) amalgamated to establish the National Union of Civil and Public Servants (NUCPS).",
+      "source_ids": ["marsh_vol5", "mrc_ptc", "co_annual_report_1988"]
+    },
+    {
+      "event_id": "ev-ptc-merger-1996",
+      "event_type": "AMALGAMATION",
+      "year": 1996,
+      "exact_date": "1996-01-01",
+      "source_union_ids": ["irsf_1938", "nucps_1988"],
+      "target_union_id": "ptc_1996",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "The Inland Revenue Staff Federation (IRSF) and the National Union of Civil and Public Servants (NUCPS) amalgamated on 1 January 1996 to establish the Public Services, Tax and Commerce Union (PTC).",
+      "source_ids": ["marsh_vol5", "mrc_ptc", "co_annual_report_1996"]
+    },
+    {
+      "event_id": "ev-pcs-amalgamation-1998",
+      "event_type": "AMALGAMATION",
+      "year": 1998,
+      "exact_date": "1998-03-08",
+      "source_union_ids": ["cpsa", "ptc_1996"],
+      "target_union_id": "pcs",
+      "statutory_basis": "Trade Union and Labour Relations (Consolidation) Act 1992, s.93",
+      "description": "The Civil and Public Services Association (CPSA) and the Public Services, Tax and Commerce Union (PTC) amalgamated on 8 March 1998 to establish the Public and Commercial Services Union (PCS).",
+      "source_ids": ["marsh_vol5", "mrc_pcs", "co_annual_report_1998"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Public Services, Health, Education)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing",
+      "notes": "Comprehensive documentation of the CPSA, IRSF, NUCPS, CSU, SCPS, and PCS line of descent."
+    },
+    {
+      "source_id": "humphreys_clerks_in_civil_service",
+      "author": "Humphreys, B.V.",
+      "title": "Clerical Unions in the Civil Service",
+      "year": 1958,
+      "publisher": "Blackwell",
+      "notes": "Classic scholarly monograph detailing the early history of CSCA and civil service union recognition."
+    },
+    {
+      "source_id": "mrc_pcs",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Public and Commercial Services Union Archive Collection (MSS.415)",
+      "year": 2024
+    },
+    {
+      "source_id": "mrc_cpsa",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Civil and Public Services Association Archive (MSS.415/CP)",
+      "year": 2024
+    },
+    {
+      "source_id": "mrc_ptc",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Public Services, Tax and Commerce Union / IRSF / NUCPS Archive (MSS.415/PT)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1988",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1988",
+      "year": 1989,
+      "publisher": "HMSO"
+    },
+    {
+      "source_id": "co_annual_report_1996",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1996",
+      "year": 1997,
+      "publisher": "HMSO"
+    },
+    {
+      "source_id": "co_annual_report_1998",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1998",
+      "year": 1999,
+      "publisher": "HMSO",
+      "notes": "Statutory registration record of the amalgamation of CPSA (055T) and PTC (754T) into PCS (784T)."
+    }
+  ]
+}

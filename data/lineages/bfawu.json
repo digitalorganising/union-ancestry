@@ -1,0 +1,60 @@
+{
+  "affiliate_id": "bfawu",
+  "canonical_name": "Bakers, Food and Allied Workers Union",
+  "short_name": "BFAWU",
+  "nodes": [
+    {
+      "id": "bfawu",
+      "canonical_name": "Bakers, Food and Allied Workers Union",
+      "short_name": "BFAWU",
+      "other_names": [
+        "Friendly Association of Operative Bakers of Manchester and District (1847-1861)",
+        "Amalgamated Union of Operative Bakers and Confectioners of Great Britain and Ireland (1861-1964)",
+        "Bakers' Union (1964-1977)"
+      ],
+      "founded_year": 1847,
+      "founded_date": "1847-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "009T",
+      "mrc_warwick_ref": "MSS.38",
+      "sector": ["Plant Bakers", "Craft Bakeries", "Industrial Food Processing", "Fast Food Workers (McStrike campaign)", "Confectionery Manufacturing"],
+      "headquarters_historical": "Stanborough House, Great North Road, Stanborough, Welwyn Garden City, Herts AL8 7TA",
+      "summary": "Founded in Manchester in 1847 as the Friendly Association of Operative Bakers. One of the oldest surviving trade unions in Britain, it led historic 19th-century campaigns against cellar bakeries, 100-hour work weeks, and night baking, evolving into today's vanguard union for food processing and hospitality workers.",
+      "source_ids": ["marsh_vol5", "mrc_bfawu", "co_annual_report_1977", "baker_history_of_bakery_trade_unionism"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol5",
+      "author": "Marsh, Arthur and Smethurst, John B.",
+      "title": "Historical Directory of Trade Unions: Volume 5 (Food, Agriculture, Public Services)",
+      "volume": 5,
+      "year": 2006,
+      "publisher": "Ashgate Publishing"
+    },
+    {
+      "source_id": "baker_history_of_bakery_trade_unionism",
+      "author": "Hall, J.",
+      "title": "A Hundred Years of Bakery Trade Unionism 1847-1947",
+      "year": 1947,
+      "publisher": "BFAWU"
+    },
+    {
+      "source_id": "mrc_bfawu",
+      "author": "Modern Records Centre, University of Warwick",
+      "title": "Bakers, Food and Allied Workers Union Archive Collection (MSS.38)",
+      "year": 2024
+    },
+    {
+      "source_id": "co_annual_report_1977",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1977",
+      "year": 1978,
+      "publisher": "HMSO"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "affiliate_id": "skg",
+  "canonical_name": "Skilled and Technical Staff Union",
+  "short_name": "STSU",
+  "nodes": [
+    {
+      "id": "skg",
+      "canonical_name": "Skilled and Technical Staff Union",
+      "short_name": "STSU",
+      "other_names": [
+        "Staff Association of the Metal Box Company (SAMB, 1972-1992)",
+        "Skilled and Technical Staff Union (STSU)"
+      ],
+      "founded_year": 1972,
+      "founded_date": "1972-01-01",
+      "dissolved_year": null,
+      "dissolved_date": null,
+      "fate": "Active TUC affiliate",
+      "is_current_tuc_affiliate": true,
+      "co_registration_number": "580T",
+      "mrc_warwick_ref": "STSU Archives, Brighouse",
+      "sector": ["Packaging Engineering", "Container Manufacturing Technicians", "Industrial Supervisors", "Specialist Plant Engineers"],
+      "headquarters_historical": "Unit 2, Phoenix Business Park, Brighouse HD6 1LQ",
+      "summary": "Founded in 1972 as the Staff Association of the Metal Box Company (SAMB) to represent technical, supervisory, and engineering personnel. Renamed the Skilled and Technical Staff Union (STSU), holding collective bargaining rights across Crown Packaging and specialized industrial packaging plants.",
+      "source_ids": ["marsh_vol2", "co_annual_report_1975"]
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "source_id": "marsh_vol2",
+      "author": "Marsh, Arthur and Ryan, Victoria",
+      "title": "Historical Directory of Trade Unions: Volume 2 (Engineering, Metals)",
+      "volume": 2,
+      "year": 1984,
+      "publisher": "Gower Press"
+    },
+    {
+      "source_id": "co_annual_report_1975",
+      "author": "Certification Officer for Trade Unions and Employers' Associations",
+      "title": "Annual Report of the Certification Officer 1975",
+      "year": 1976,
+      "publisher": "HMSO"
+    }
+  ]
+}
